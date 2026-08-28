@@ -1,0 +1,3337 @@
+{
+  "auth": {
+    "fingerprint": {
+      "disconnected": "קורא טביעות האצבע נותק",
+      "error": "שגיאת אימות טביעת אצבע",
+      "no-match": "טביעת האצבע לא תואמת",
+      "not-centered": "מרכז את האצבע ונסה שוב",
+      "present": "קורא טביעת אצבע...",
+      "ready": "הנח את האצבע על הקורא",
+      "remove-and-retry": "הסר את האצבע ונסה שוב",
+      "retry": "סרוק את טביעת האצבע שלך שוב",
+      "swipe-too-short": "ההחלקה הייתה קצרה מדי, נסה שוב",
+      "too-many-attempts": "טביעת אצבע הושבתה (יותר מדי ניסיונות)"
+    },
+    "pam": {
+      "authentication-failed": "האימות נכשל",
+      "start-failed": "הפעלת PAM נכשלה",
+      "user-unavailable": "לא ניתן לזהות את המשתמש הנוכחי"
+    },
+    "polkit": {
+      "authenticate": "אמת",
+      "authenticating": "מאמת...",
+      "default-message": "נדרש אימות",
+      "invalid-password": "סיסמה שגויה",
+      "password-placeholder": "סיסמה",
+      "title": "נדרש אימות"
+    }
+  },
+  "bar": {
+    "screenshot": {
+      "choose-display": "בחר תצוגה",
+      "confirm-region": "Enter או Space כדי לצלם · Esc לביטול · גרור לבחירה מחדש",
+      "fullscreen": "מסך מלא",
+      "region": "בחר אזור"
+    },
+    "widgets": {
+      "active-window": {
+        "no-active-window": "אין חלון פעיל"
+      },
+      "bluetooth": {
+        "connected": "מחובר"
+      },
+      "brightness": {
+        "brightness": "בהירות",
+        "display": "תצוגה"
+      },
+      "lock-keys": {
+        "caps": "Caps",
+        "caps-short": "C",
+        "num": "Num",
+        "num-short": "N",
+        "scroll": "Scroll",
+        "scroll-short": "S"
+      },
+      "media": {
+        "nothing-playing": "לא מתנגן כלום",
+        "playing": "מתנגן"
+      },
+      "network": {
+        "active": "פעיל",
+        "connected": "מחובר",
+        "connecting": "מתחבר",
+        "download": "הורדה",
+        "interface": "ממשק",
+        "ip": "IP",
+        "network": "רשת",
+        "networks": "רשתות",
+        "networks-count": "{count} רשת",
+        "networks-count-plural": "{count} רשתות",
+        "no": "לא",
+        "not-connected": "לא מחובר",
+        "off": "כבוי",
+        "on": "מופעל",
+        "scanning": "סורק",
+        "signal": "אות",
+        "upload": "העלאה",
+        "vpn": "VPN",
+        "wifi": "Wi-Fi",
+        "wired": "קווי",
+        "yes": "כן"
+      },
+      "privacy": {
+        "camera": "מצלמה",
+        "microphone": "מיקרופון",
+        "screen-sharing": "שיתוף מסך"
+      },
+      "scripted": {
+        "reload-failed": "טעינת סקריפט מחדש נכשלה",
+        "reloaded": "הסקריפט נטען מחדש"
+      },
+      "sysmon": {
+        "cpu": "CPU",
+        "cpu-temp": "CPU Temp",
+        "disk": "דיסק",
+        "download": "הורדה",
+        "gpu-temp": "GPU Temp",
+        "gpu-usage": "שימוש ב-GPU",
+        "gpu-vram": "GPU VRAM",
+        "ram": "RAM",
+        "swap": "Swap",
+        "system": "מערכת",
+        "upload": "העלאה"
+      },
+      "volume": {
+        "device": "מכשיר",
+        "mic": "מיקרופון",
+        "volume": "עוצמת שמע"
+      },
+      "weather": {
+        "default": "מזג אוויר",
+        "error": "שגיאת מזג אוויר",
+        "loading": "מזג אוויר...",
+        "no-location": "אין מיקום",
+        "off": "מזג אוויר כבוי"
+      }
+    }
+  },
+  "clipboard": {
+    "actions": {
+      "clear-all": "נקה הכל",
+      "delete-item": "מחק פריט",
+      "keep-pinned": "שמור נעוצים"
+    },
+    "confirm": {
+      "clear-desc": "בחר אם לשמור פריטים נעוצים.",
+      "clear-desc-all-pinned": "כל פריט נעוץ. השתמש ב'נקה הכל' כדי להסיר את כולם.",
+      "clear-desc-no-pinned": "פעולה זו מסירה כל רשומה מהיסטוריית הלוח.",
+      "clear-title": "לנקות את היסטוריית הלוח?",
+      "delete-desc": "פעולה זו מסירה את הפריט שנבחר מהיסטוריית הלוח.",
+      "delete-title": "למחוק פריט מהלוח?"
+    },
+    "empty": {
+      "history-message": "אין רשומות בהיסטוריית הלוח.",
+      "history-title": "היסטוריית הלוח ריקה",
+      "no-matches-message": "אין רשומות שתואמות לסינון הנוכחי.",
+      "no-matches-title": "אין רשומות תואמות"
+    },
+    "entry": {
+      "image": "תמונה",
+      "title": "רשומת לוח"
+    },
+    "filter-placeholder": "סנן לוח...",
+    "preview": {
+      "empty-text-payload": "(תוכן טקסט ריק)",
+      "image-title": "רשומת תמונה בלוח",
+      "loading": "טוען תצוגה מקדימה...",
+      "text-title": "רשומת טקסט בלוח",
+      "truncated": "… קוצץ"
+    },
+    "title": "לוח"
+  },
+  "common": {
+    "actions": {
+      "apply": "החל",
+      "cancel": "ביטול"
+    },
+    "states": {
+      "auto": "אוטומטי",
+      "custom": "מותאם אישית",
+      "inherit": "הורשה",
+      "off": "כבוי"
+    }
+  },
+  "control-center": {
+    "audio": {
+      "application-volumes": "עוצמות שמע של אפליקציות",
+      "choose-effects-profile": "בחר פרופיל",
+      "effects-profile": "אפקטים",
+      "input-device-prefix": "קלט:",
+      "no-application-audio": "אין שמע מאפליקציות",
+      "no-application-audio-body": "אין כרגע זרמי שמע של אפליקציות.",
+      "no-input-devices": "אין מכשירי קלט",
+      "no-input-devices-body": "אין כרגע מקורות הקלטה זמינים.",
+      "no-input-selected": "לא נבחר מכשיר קלט",
+      "no-output-devices": "אין מכשירי פלט",
+      "no-output-devices-body": "אין כרגע התקני שמע זמינים.",
+      "no-output-selected": "לא נבחר מכשיר פלט",
+      "output-device-prefix": "פלט:",
+      "unavailable-body": "PipeWire אינו פעיל.",
+      "unavailable-title": "שמע אינו זמין"
+    },
+    "bluetooth": {
+      "accept": "קבל",
+      "auto-reconnect": "חיבור אוטומטי מחדש",
+      "bluetooth": "Bluetooth",
+      "enter-code": "הזן קוד",
+      "no-devices": "לא נמצאו מכשירים. התחל סריקה כדי לגלות מכשירי Bluetooth קרובים.",
+      "off": "Bluetooth כבוי",
+      "pair-title": "התאם ל-{device}",
+      "pairing-detail": {
+        "authorize": "לקבל את בקשת ההתאמה הנכנסת?",
+        "authorize-service": "לאשר גישה לשירות {uuid}?",
+        "confirm": "אשר שהקוד הזה תואם לקוד שמוצג במכשיר:",
+        "display-passkey": "הזן את הקוד הזה במכשיר:",
+        "display-pin": "הזן את ה-PIN הזה במכשיר:",
+        "passkey": "הזן את הקוד שמוצג במכשיר:",
+        "pin-code": "הזן את ה-PIN שמוצג במכשיר:"
+      },
+      "reject": "דחה",
+      "rfkill-blocked": "Bluetooth חסום על ידי המערכת. הפעל אותו כדי לשחרר את החסימה.",
+      "sections": {
+        "available": "זמינים",
+        "connected": "מחוברים",
+        "paired": "מותאמים"
+      },
+      "unavailable": "שירות Bluetooth לא זמין",
+      "unknown-device": "מכשיר לא ידוע",
+      "visible": "ניתן לגילוי על ידי מכשירים קרובים"
+    },
+    "calendar": {
+      "all-day": "כל היום",
+      "events": "אירועים",
+      "no-events": "אין אירועים.",
+      "today": "היום"
+    },
+    "display": {
+      "disabled": "מושבת",
+      "no-displays": "אין צגים זמינים",
+      "unknown-resolution": "רזולוציה לא ידועה"
+    },
+    "home": {
+      "avatar-error-title": "האווטאר לא עודכן",
+      "media": {
+        "idle": "בהמתנה",
+        "no-active-player": "אין נגן פעיל",
+        "nothing-playing": "לא מתנגן כלום",
+        "paused": "מושהה",
+        "playback-unavailable": "הפעלה לא זמינה",
+        "playing": "מתנגן",
+        "unavailable": "לא זמין",
+        "unknown-artist": "אמן לא ידוע",
+        "unknown-track": "רצועה לא ידועה"
+      },
+      "select-avatar": "בחר אווטאר",
+      "unknown": "לא ידוע",
+      "uptime": "זמן פעולה - {uptime}",
+      "weather": {
+        "data-unavailable": "נתוני מזג אוויר לא זמינים.",
+        "disabled": "מזג אוויר מושבת בהגדרות.",
+        "fetching": "מביא תחזית..."
+      }
+    },
+    "media": {
+      "active-player": "נגן פעיל",
+      "nothing-playing": "לא מתנגן כלום",
+      "now-playing": "מתנגן כעת",
+      "start-playback": "התחל הפעלה באפליקציית MPRIS"
+    },
+    "network": {
+      "connect": "התחבר",
+      "current-connection": "חיבור נוכחי",
+      "no-networks": "אין רשתות בטווח",
+      "not-connected": "לא מחובר",
+      "password": "סיסמה",
+      "password-prompt": "הזן סיסמה",
+      "password-prompt-for": "הזן סיסמה עבור {ssid}",
+      "unavailable-detail": "התקן והפעל את NetworkManager כדי לנהל רשתות מכאן.",
+      "unavailable-title": "NetworkManager אינו זמין",
+      "vpns": "VPNs",
+      "wi-fi": "Wi-Fi",
+      "wifi": "Wi-Fi",
+      "wifi-off": "Wi-Fi כבוי",
+      "wifi-on": "Wi-Fi מופעל",
+      "wired-connection": "חיבור קווי"
+    },
+    "notifications": {
+      "clear-all": "נקה את כל ההתראות",
+      "dnd-off": "כבה 'נא לא להפריע'",
+      "dnd-on": "הפעל 'נא לא להפריע'",
+      "empty-body": "התראות אחרונות יופיעו כאן.",
+      "empty-title": "אין התראות",
+      "filter": {
+        "all": "הכל",
+        "older": "ישנות יותר",
+        "today": "היום",
+        "yesterday": "אתמול"
+      },
+      "filter-empty-body": "אין התראות שתואמות לסינון זה.",
+      "filter-empty-title": "אין פה כלום",
+      "untitled": "התראה ללא כותרת"
+    },
+    "power": {
+      "battery": "סוללה",
+      "design-capacity": "מקיבולת העיצוב המקורית",
+      "health": "בריאות סוללה",
+      "performance-inhibited": "ביצועים לא זמינים",
+      "peripherals": "מכשירים מחוברים",
+      "power-profile": "פרופיל צריכת חשמל",
+      "time-to-empty": "נותרו {time}",
+      "time-to-full": "{time} עד לטעינה מלאה",
+      "unknown-device": "מכשיר לא ידוע"
+    },
+    "screen-time": {
+      "disabled": "מעקב זמן מסך כבוי. הפעל אותו בהגדרות כדי להקליט שימוש לפי אפליקציה.",
+      "empty": "טרם הוקלט שימוש באפליקציות. התמקד בחלון כדי להתחיל לעקוב.",
+      "hour-0": "00:00",
+      "hour-12": "12:00",
+      "hour-18": "18:00",
+      "hour-6": "06:00",
+      "most-used": "בשימוש הרב ביותר",
+      "range": {
+        "14-days": "14 ימים",
+        "3-days": "3 ימים",
+        "today": "היום"
+      }
+    },
+    "shortcuts": {
+      "audio": "שמע",
+      "bluetooth": "Bluetooth",
+      "caffeine": "Caffeine",
+      "clipboard": "לוח",
+      "dark-mode": {
+        "auto": "מצב אוטומטי",
+        "dark": "מצב כהה",
+        "light": "מצב בהיר"
+      },
+      "keyboard-layout": "פריסה",
+      "media": "מדיה",
+      "mic-mute": "מיקרופון",
+      "nightlight": "תאורת לילה",
+      "nightlight-states": {
+        "forced": "מופעל תמיד",
+        "off": "תאורת לילה",
+        "scheduled-day": "מתוזמן",
+        "scheduled-night": "פועל"
+      },
+      "notification": "DND",
+      "power-profile": "צריכת חשמל",
+      "screen-time": "זמן מסך",
+      "session": "סשן",
+      "system": "מערכת",
+      "wallpaper": "רקע",
+      "weather": "מזג אוויר",
+      "wifi": "Wi-Fi"
+    },
+    "system": {
+      "labels": {
+        "load": "עומס CPU",
+        "ram": "RAM",
+        "swap": "Swap"
+      },
+      "titles": {
+        "cpu": "CPU",
+        "gpu": "GPU",
+        "memory": "זיכרון",
+        "network": "רשת",
+        "resources": "משאבים",
+        "system": "מערכת"
+      },
+      "tooltips": {
+        "load": "ממוצע עומס על פני 1 / 5 / 15 דקות"
+      },
+      "unknown": "לא ידוע",
+      "uptime-prefix": "פועל {uptime} · {osAge}"
+    },
+    "tabs": {
+      "audio": "שמע",
+      "bluetooth": "Bluetooth",
+      "calendar": "לוח שנה",
+      "display": "צג",
+      "home": "בית",
+      "media": "מדיה",
+      "network": "רשת",
+      "notifications": "התראות",
+      "power": "צריכת חשמל",
+      "screen-time": "זמן מסך",
+      "system": "מערכת",
+      "weather": "מזג אוויר"
+    },
+    "weather": {
+      "data-unavailable": "נתוני מזג אוויר לא זמינים",
+      "details": {
+        "elevation": "גובה",
+        "sunrise": "זריחה",
+        "sunset": "שקיעה",
+        "temp-max": "טמפרטורה מרבית",
+        "temp-min": "טמפרטורה מזערית",
+        "timezone": "אזור זמן",
+        "wind": "רוח"
+      },
+      "disabled": "הפעל [weather] ב-config.toml",
+      "fetching": "מביא תחזית...",
+      "forecast-placeholder": {
+        "day": "ראשון",
+        "description": "מזג אוויר",
+        "temperature": "10 / 4C"
+      },
+      "location-unavailable": "מיקום לא זמין",
+      "no-location-body": "הוסף את הכתובת שלך או הפעל איתור אוטומטי בהגדרות המיקום.",
+      "no-location-title": "לא הוגדר מיקום",
+      "refreshing": "מרענן מזג אוויר...",
+      "waiting": "ממתין לנתוני מזג אוויר"
+    }
+  },
+  "desktop-widgets": {
+    "editor": {
+      "actions": {
+        "add": "הוסף",
+        "clone": "שכפל (Ctrl+C, Ctrl+V כדי להעתיק/להדביק)",
+        "done": "סיום",
+        "flip-horizontal": "הפוך אופקית",
+        "flip-vertical": "הפוך אנכית",
+        "hide": "הסתר",
+        "settings": "הגדרות",
+        "show": "הצג",
+        "stack-back": "העבר לאחור",
+        "stack-front": "העבר לחזית",
+        "trash": "מחק"
+      },
+      "dialogs": {
+        "select-sticker-image": "בחר תמונת מדבקה"
+      },
+      "settings": {
+        "aspect-ratio": "יחס גובה-רוחב",
+        "background": "רקע",
+        "background-color": "צבע",
+        "background-opacity": "אטימות",
+        "background-padding": "ריווח פנימי (Padding)",
+        "background-radius": "רדיוס",
+        "background-section": "רקע",
+        "bands": "רצועות",
+        "bar-width": "רוחב פס",
+        "bloom-intensity": "Bloom",
+        "center-text": "מרכז טקסט",
+        "centered": "ממורכז",
+        "change-image": "שנה…",
+        "circle": "מעגל",
+        "clock-style": "סגנון שעון",
+        "clock-style-analog": "אנלוגי",
+        "clock-style-digital": "דיגיטלי",
+        "color": "צבע",
+        "color-1": "צבע ראשון",
+        "color-2": "צבע שני",
+        "color2": "צבע 2",
+        "command": "פקודה",
+        "custom-color": "מותאם אישית…",
+        "description": "תיאור",
+        "display": "תצוגה",
+        "display-gauge": "Gauge",
+        "display-graph": "גרף",
+        "fade-when-idle": "עמעם בעת המתנה",
+        "font-family": "גופן",
+        "font-family-default": "ברירת מחדל של המערכת",
+        "forecast-days": "ימי תחזית",
+        "format": "פורמט",
+        "gauge-layout": "פריסת Gauge",
+        "glyph": "סמל (Glyph)",
+        "hide-when-no-media": "הסתר כשאין מדיה",
+        "highlight-color": "צבע הדגשה",
+        "horizontal": "אופקי",
+        "hover-background": "רקע במעבר עכבר",
+        "hover-foreground": "חזית במעבר עכבר",
+        "image-path": "תמונה",
+        "inner-diameter": "קוטר פנימי",
+        "input-opacity": "אטימות קלט",
+        "input-radius": "רדיוס קלט",
+        "interface": "ממשק",
+        "label": "תווית",
+        "label-min-width": "רוחב תווית מינימלי",
+        "layout": "פריסה",
+        "mirrored": "משוקף",
+        "opacity": "אטימות",
+        "primary-color": "צבע ראשי",
+        "reset-defaults": "אפס לברירות מחדל",
+        "ring-opacity": "אטימות טבעת",
+        "rotation-speed": "מהירות סיבוב",
+        "secondary-color": "צבע משני",
+        "sensitivity": "רגישות",
+        "shadow": "צל",
+        "show-forecast": "הצג תחזית",
+        "show-label": "הצג תווית",
+        "show-login-button": "כפתור התחברות",
+        "show-when-idle": "הצג בעת המתנה",
+        "stat": "מדד",
+        "stat-cpu-temp": "CPU Temp",
+        "stat-cpu-usage": "שימוש ב-CPU",
+        "stat-gpu-temp": "GPU Temp",
+        "stat-gpu-usage": "שימוש ב-GPU",
+        "stat-gpu-vram": "GPU VRAM",
+        "stat-net-rx": "רשת Rx",
+        "stat-net-tx": "רשת Tx",
+        "stat-none": "ללא",
+        "stat-ram-pct": "% RAM",
+        "stat-swap-pct": "% Swap",
+        "stat2": "מדד 2",
+        "title": "כותרת",
+        "variant": "סגנון",
+        "variant-default": "ברירת מחדל",
+        "variant-destructive": "הרסני",
+        "variant-ghost": "Ghost",
+        "variant-outline": "Outline",
+        "variant-primary": "ראשי",
+        "variant-secondary": "משני",
+        "vertical": "אנכי",
+        "visualization-mode": "מצב",
+        "visualization-mode-all": "הכל",
+        "visualization-mode-bars": "פסים",
+        "visualization-mode-bars-rings": "פסים + טבעות",
+        "visualization-mode-rings": "טבעות",
+        "visualization-mode-wave": "גל",
+        "visualization-mode-wave-rings": "גל + טבעות",
+        "wave-thickness": "עובי גל",
+        "widget-section": "ווידג'ט"
+      },
+      "state": {
+        "grid-off": "רשת כבויה",
+        "grid-on": "רשת דולקת"
+      },
+      "title": "ווידג'טים בשולחן העבודה",
+      "types": {
+        "audio-visualizer": "ויזואליזציית שמע",
+        "button": "כפתור",
+        "clock": "שעון",
+        "fancy-audio-visualizer": "ויזואליזציית שמע מתקדמת",
+        "label": "תווית",
+        "login-box": "תיבת התחברות",
+        "media-player": "נגן מדיה",
+        "sticker": "מדבקה",
+        "system-monitor": "מנטר מערכת",
+        "weather": "מזג אוויר"
+      }
+    },
+    "media": {
+      "nothing-playing": "לא מתנגן כלום"
+    },
+    "weather": {
+      "error": "שגיאה",
+      "loading": "טוען",
+      "no-location": "אין מיקום",
+      "off": "מזג אוויר כבוי"
+    }
+  },
+  "dock": {
+    "actions": {
+      "close": "סגור",
+      "close-all": "סגור הכל"
+    },
+    "launcher": "משגר"
+  },
+  "internal-apps": {
+    "settings": {
+      "display-name": "הגדרות"
+    }
+  },
+  "launcher": {
+    "categories": {
+      "all": "הכל",
+      "applications": {
+        "development": "פיתוח",
+        "education": "חינוך",
+        "games": "משחקים",
+        "graphics": "גרפיקה",
+        "internet": "אינטרנט",
+        "multimedia": "מולטימדיה",
+        "office": "משרד",
+        "system": "מערכת",
+        "utilities": "כלים שימושיים"
+      },
+      "emoji": {
+        "activity": "פעילות",
+        "animals": "חיות",
+        "flags": "דגלים",
+        "food": "אוכל",
+        "nature": "טבע",
+        "objects": "חפצים",
+        "people": "אנשים",
+        "symbols": "סמלים",
+        "travel": "נסיעות"
+      },
+      "recently-used": "בשימוש לאחרונה"
+    },
+    "context-menu": {
+      "open": "פתח",
+      "pin-to-dock": "נעץ ב-Dock",
+      "unpin-from-dock": "הסר נעציצה מ-Dock"
+    },
+    "empty": {
+      "no-results": "לא נמצאו תוצאות",
+      "type-to-search": "הקלד לחיפוש..."
+    },
+    "providers": {
+      "applications": {
+        "title": "אפליקציות"
+      },
+      "calculator": {
+        "title": "מחשבון"
+      },
+      "emoji": {
+        "title": "אימוג'י"
+      },
+      "session": {
+        "action-subtitle": "הפעל פעולת סשן",
+        "command-subtitle": "הפעל פקודה מוגדרת",
+        "title": "סשן"
+      },
+      "wallpaper": {
+        "title": "רקע"
+      },
+      "window": {
+        "title": "חלונות"
+      }
+    },
+    "search-placeholder": "חיפוש אפליקציות..."
+  },
+  "location": {
+    "errors": {
+      "address-lookup-failed": "חיפוש כתובת נכשל",
+      "ip-geolocation-failed": "זיהוי מיקום לפי IP נכשל",
+      "parse-geocode": "לא ניתן לפענח תגובת קידוד גאוגרפי",
+      "parse-ip-geolocation": "לא ניתן לפענח תגובת זיהוי מיקום לפי IP"
+    },
+    "locations": {
+      "current": "מיקום נוכחי"
+    },
+    "source": {
+      "address": "כתובת",
+      "auto": "אוטומטי"
+    }
+  },
+  "lockscreen": {
+    "authenticating": "מאמת...",
+    "authentication-failed": "האימות נכשל",
+    "password-cleared": "הסיסמה נמחקה",
+    "password-placeholder": "סיסמה",
+    "ready": "הקלד את הסיסמה שלך ולחץ Enter.",
+    "unlocked": "לא נעול",
+    "waiting": "ממתין לאישור נעילה..."
+  },
+  "notifications": {
+    "actions": {
+      "fallback": "פעולה",
+      "open": "פתח"
+    },
+    "inline-reply": {
+      "button": "השב",
+      "placeholder": "הקלד תגובה..."
+    },
+    "internal": {
+      "battery": "סוללה",
+      "battery-critical-body": "{device}: {percent}% - המחשב שלך יכבה בקרוב",
+      "battery-critical-title": "סוללה חלשה באופן קריטי",
+      "battery-device": "מכשיר סוללה",
+      "battery-low-body": "{device}: נותרו {percent}%",
+      "battery-low-title": "סוללה חלשה",
+      "calendar": "לוח שנה",
+      "calendar-google-connect-browser-failed": "לא ניתן היה להפעיל דפדפן לאימות ב-Google. בדוק את הגדרות דפדפן ברירת המחדל או את הגדרות xdg-open שלך.",
+      "calendar-google-connect-expired": "האימות ב-Google פג לפני סיום ההתחברות. התחל את החיבור מחדש.",
+      "calendar-google-connect-failed-title": "חיבור ל-Google Calendar נכשל",
+      "calendar-google-connect-missing-account": "אף חשבון יומן Google מוגדר לא תואם ל-\"{account}\".",
+      "calendar-google-connect-rate-limited": "אימות Google הוגבל זמנית. המתן מעט ונסה שוב.",
+      "calendar-google-connect-result-failed": "לא ניתן היה לסיים את אימות Google. התחל את החיבור מחדש.",
+      "calendar-google-connect-start-failed": "לא ניתן היה להתחיל אימות Google. בדוק את חיבור הרשת שלך ונסה שוב.",
+      "calendar-google-connect-start-http": "לא ניתן היה להתחיל אימות Google. פלטפורמת ה-OAuth החזירה שגיאת HTTP {status}.",
+      "calendar-google-connect-timeout": "אימות Google הסתיים עקב חריגה מזמן. התחל את החיבור מחדש כשאתה מוכן להתחבר.",
+      "dbus-disabled": "התראות DBus כבויות",
+      "desktop-widgets-editor": "עורך הווידג'טים",
+      "desktop-widgets-editor-enabled": "עורך הווידג'טים לשולחן העבודה דולק. עבור לסביבת עבודה ריקה כדי לראות את שכבת העורך.",
+      "greeter-sync": "Noctalia Greeter",
+      "greeter-sync-pending": "ממתין לאישור מנהל מערכת כדי לכתוב ל-greeter.",
+      "greeter-sync-pending-console": "ממתין לאישור מנהל מערכת. אשר את הודעת ה-polkit ב-Noctalia, ב-TTY או במסוף, או הפעל את pkexec באופן ידני.",
+      "greeter-sync-pending-manual": "הקבצים מוכנים. הפעל במסוף: pkexec noctalia-greeter-apply-appearance \"$XDG_RUNTIME_DIR/noctalia-greeter-sync\". או הגדר את shell.greeter_sync.privilege_command (לדוגמה ghostty -e pkexec) וסנכרן שוב.",
+      "greeter-sync-success": "המראה סונכרן. השינויים יחולו במסך ההתחברות הבא.",
+      "greeter-sync-timeout": "סנכרון Greeter עדיין ממתין לאישור מנהל מערכת. חפש הודעת polkit ב-TTY או במסוף, הפעל את סוכן ה-polkit בהגדרות האבטחה, או הפעל את pkexec ידנית.",
+      "greeter-sync-timeout-manual": "סנכרון Greeter עדיין דורש אישור מנהל מערכת. הפעל במסוף: pkexec noctalia-greeter-apply-appearance \"$XDG_RUNTIME_DIR/noctalia-greeter-sync\"",
+      "keybind-app": "Noctalia",
+      "keybind-invalid-modifier": "קיצור זה מקבל מקש בודד ללא מקשי שינוי (modifiers).",
+      "keybind-invalid-printable": "מקשים הניתנים להדפסה (אותיות, מספרים, סמלים) דורשים מקש שינוי כמו Ctrl או Alt.",
+      "keybind-invalid-super": "לא ניתן להשתמש במקש Super/Windows בקיצורי מקשים של המעטפת.",
+      "keybind-invalid-title": "קיצור דרך לא מורשה",
+      "launcher-usage-reset": "משגר",
+      "launcher-usage-reset-success": "נתוני השימוש נמחקו.",
+      "lockscreen-widgets-editor": "עורך ווידג'טים למסך הנעילה",
+      "lockscreen-widgets-editor-blocked-locked": "שחרר את נעילת הסשן לפני עריכת ווידג'טים למסך הנעילה.",
+      "lockscreen-widgets-editor-enabled": "עורך ווידג'טים למסך הנעילה דולק. ארגן ווידג'טים בשכבת התצוגה המקדימה, ואז נעל את הסשן כדי לוודא את הפריסה.",
+      "mpris-disabled": "MPRIS מושבת",
+      "polkit-agent": "סוכן Polkit",
+      "polkit-no-session": "סוכן Polkit דורש logind, elogind, או XDG_SESSION_ID. בתצורות עם seatd בלבד הוא אינו יכול להירשם להודעות גרפיות. השתמש במסוף pkexec לסנכרון greeter, או התקן את elogind לאימות תוך-כדי סשן.",
+      "screen-time-reset": "זמן מסך",
+      "screen-time-reset-success": "היסטוריית השימוש נמחקה.",
+      "session-bus-unavailable": "Session bus לא זמין",
+      "wallpaper-palette-export": "פלטה מותאמת אישית",
+      "wallpaper-palette-export-success": "\"{name}\" נשמר ומקור הפלטה שונה למותאם אישית."
+    }
+  },
+  "osd": {
+    "bluetooth": {
+      "off": "Bluetooth כבוי",
+      "on": "Bluetooth מופעל"
+    },
+    "caffeine": {
+      "off": "Caffeine כבוי",
+      "on": "Caffeine מופעל"
+    },
+    "dnd": {
+      "off": "DND כבוי",
+      "on": "DND מופעל"
+    },
+    "effects": {
+      "input": "אפקטי קלט",
+      "output": "אפקטי פלט"
+    },
+    "lock-keys": {
+      "caps-off": "Caps Lock כבוי",
+      "caps-on": "Caps Lock מופעל",
+      "num-off": "Num Lock כבוי",
+      "num-on": "Num Lock מופעל",
+      "scroll-off": "Scroll Lock כבוי",
+      "scroll-on": "Scroll Lock מופעל"
+    },
+    "nightlight": {
+      "forced": "מופעל תמיד",
+      "off": "תאורת לילה כבויה",
+      "running": "פועל",
+      "scheduled": "מתוזמן"
+    },
+    "privacy": {
+      "camera-off": "מצלמה הופסקה",
+      "camera-on": "מצלמה פעילה",
+      "mic-off": "מיקרופון הופסק",
+      "mic-on": "מיקרופון פעיל",
+      "screen-off": "שיתוף מסך הופסק",
+      "screen-on": "שיתוף מסך פעיל"
+    },
+    "wifi": {
+      "off": "Wi-Fi כבוי",
+      "on": "Wi-Fi מופעל"
+    }
+  },
+  "power": {
+    "battery": {
+      "states": {
+        "battery": "סוללה",
+        "charging": "בטעינה",
+        "discharging": "נפרקת",
+        "empty": "ריקה",
+        "pending-discharge": "ממתין לפריקה",
+        "plugged-in": "מחובר לחשמל"
+      },
+      "tooltip": {
+        "device": "סוללה",
+        "device-numbered": "סוללה {index}",
+        "health": "בריאות",
+        "rate": "קצב",
+        "status": "סטטוס",
+        "time-left": "זמן נותר",
+        "time-to-full": "זמן לטעינה מלאה",
+        "unknown-device": "מכשיר לא ידוע"
+      }
+    },
+    "profiles": {
+      "balanced": "מאוזן",
+      "performance": "ביצועים",
+      "power-saver": "חיסכון בחשמל"
+    }
+  },
+  "session": {
+    "actions": {
+      "custom": "מותאם אישית",
+      "lock": "נעילה",
+      "lock-and-suspend": "נעל והשהה",
+      "logout": "התנתק",
+      "reboot": "הפעל מחדש",
+      "shutdown": "כיבוי",
+      "suspend": "השהה"
+    },
+    "errors": {
+      "lock-body": "פרוטוקול נעילת הסשן אינו זמין.",
+      "lock-title": "נעילה לא זמינה"
+    }
+  },
+  "settings": {
+    "actions": {
+      "reset": "אפס"
+    },
+    "badges": {
+      "advanced": "מתקדם",
+      "inherited": "הורשה",
+      "monitor": "צג",
+      "official": "רשמי",
+      "override": "עקיפה"
+    },
+    "calendar-accounts": {
+      "add-title": "הוסף חשבון לוח שנה",
+      "color-label": "צבע",
+      "delete-error": "לא ניתן היה למחוק את חשבון לוח השנה.",
+      "edit-title": "ערוך חשבון לוח שנה",
+      "id-label": "מזהה חשבון",
+      "invalid": "בדוק את שדות חשבון לוח השנה המודגשים.",
+      "name-label": "שם תצוגה",
+      "name-placeholder": "יומן אישי",
+      "password-keep-placeholder": "השאר ריק כדי לשמור את הסיסמה הנוכחית",
+      "password-label": "סיסמת אפליקציה",
+      "password-placeholder": "סיסמה ייעודית לאפליקציה",
+      "password-save-error": "לא ניתן היה לשמור את סיסמת חשבון לוח השנה.",
+      "provider": {
+        "custom": "CalDAV",
+        "google": "Google",
+        "icloud": "iCloud"
+      },
+      "provider-label": "ספק",
+      "save": "שמור",
+      "save-connect": "שמור והתחבר",
+      "save-error": "לא ניתן היה לשמור את חשבון לוח השנה.",
+      "server-url-label": "כתובת שרת",
+      "username-label": "שם משתמש",
+      "username-placeholder": "name@example.com"
+    },
+    "controls": {
+      "keybind": {
+        "add": "לחץ להוספת קיצור מקשים",
+        "recording-placeholder": "הקש על צירוף מקשים…",
+        "unset-placeholder": "לחץ כדי להגדיר…"
+      },
+      "list": {
+        "add-entry-placeholder": "הוסף רשומה…"
+      },
+      "path-browse": {
+        "file-title": "בחר קובץ",
+        "folder-title": "בחר תיקייה"
+      },
+      "select": {
+        "unknown-value": "לא ידוע: {value}"
+      }
+    },
+    "dialogs": {
+      "color-picker": {
+        "title": "בחר צבע"
+      }
+    },
+    "entities": {
+      "bar": {
+        "create": "צור",
+        "delete": "מחק",
+        "delete-confirm-desc": "סרגל זה שנוצר בממשק המשתמש יוסר מ-settings.toml.",
+        "delete-confirm-title": "למחוק את \"{name}\"?",
+        "id-placeholder": "מזהה סרגל",
+        "label": "סרגל: {name}",
+        "management": "סרגל",
+        "move-down": "הזז למטה",
+        "move-up": "הזז למעלה",
+        "new": "סרגל חדש",
+        "rename": "שנה שם",
+        "rename-save": "שמור"
+      },
+      "monitor-override": {
+        "create": "צור",
+        "delete": "מחק",
+        "delete-confirm-desc": "עקיפת צג זו שנוצרה בממשק המשתמש תוסר מ-settings.toml.",
+        "delete-confirm-title": "למחוק את \"{name}\"?",
+        "label": "צג: {name}",
+        "management": "עקיפת צג",
+        "match-placeholder": "התאמת צג",
+        "new": "עקיפת צג",
+        "rename": "שנה שם",
+        "rename-save": "שמור"
+      },
+      "widget": {
+        "add": "הוסף ווידג'ט",
+        "detail": {
+          "custom": "ווידג'ט מותאם אישית"
+        },
+        "editor": {
+          "description": "ארגן ווידג'טים ברחבי אזורי הסרגל",
+          "title": "ווידג'טים לסרגל"
+        },
+        "group": {
+          "action": "קבוצה",
+          "border": "גבול",
+          "border-description": "תפקיד צבע לקווי המתאר של ה-Capsule; נתמכים גם צבעי HEX קבועים",
+          "clear": "נקה",
+          "edit": "ערוך סגנון",
+          "fill": "רקע",
+          "fill-description": "תפקיד צבע לרקע ה-Capsule; נתמכים גם צבעי HEX קבועים",
+          "foreground": "חזית",
+          "foreground-description": "תפקיד צבע לסמל ולתווית עבור ווידג'טים בקבוצה זו",
+          "hint": "חלק מקבוצת Capsule",
+          "members": "{count} ווידג'טים",
+          "opacity": "אטימות",
+          "opacity-description": "אטימות רקע ה-Capsule",
+          "orphan": "קבוצה לא ידועה",
+          "padding": "ריווח פנימי (Padding)",
+          "padding-description": "ריווח פנימי בין קצה ה-Capsule לבין הווידג'טים שלה, בפיקסלים",
+          "radius": "רדיוס",
+          "radius-description": "רדיוס הפינות של ה-Capsule בפיקסלים; מצב 'אוטומטי' יורש את רדיוס ה-Capsule של הסרגל",
+          "selected": "{count} נבחרו",
+          "style": "סגנון",
+          "title": "קבוצת Capsule",
+          "ungroup": "בטל קיבוץ"
+        },
+        "inspector": {
+          "add-instance-title": "הוסף ווידג'ט {widget} עם שם חדש ל-{lane}",
+          "add-title": "הוסף ווידג'ט ל-{lane}",
+          "move-to-lane": "העבר ל-{lane}"
+        },
+        "instance": {
+          "create-save": "צור",
+          "delete": "מחק",
+          "delete-confirm-desc": "ווידג'ט עם שם זה יוסר מכל סרגל והגדרותיו יימחקו.",
+          "delete-confirm-title": "למחוק את \"{name}\"?",
+          "id-description": "השתמש באותיות, מספרים, קווים תחתונים או מקפים בלבד; ללא רווחים; חייב להיות ייחודי",
+          "id-placeholder": "מזהה ווידג'ט",
+          "rename": "שנה שם",
+          "rename-save": "שמור"
+        },
+        "lanes": {
+          "center": "מרכז",
+          "customize": "התאם אישית",
+          "empty": "אין ווידג'טים",
+          "empty-hint": "הוסף ווידג'ט כדי לאכלס אזור זה.",
+          "end": "סוף",
+          "start": "התחלה"
+        },
+        "picker": {
+          "empty": "לא נמצאו ווידג'טים",
+          "instance-description": "ווידג'ט עם שם לסוג \"{type}\"",
+          "instance-toggle": "ווידג'ט בעל שם",
+          "placeholder": "חפש ווידג'טים..."
+        },
+        "raw": {
+          "delete": "מחק",
+          "description": "מפתחות לא נתמכים נשמרים מתצורה של ווידג'ט זה",
+          "title": "הגדרות גולמיות"
+        },
+        "settings": {
+          "empty": "אין הגדרות שתואמות למסננים הנוכחיים.",
+          "groups": {
+            "grouping": "קיבוץ",
+            "presentation": "תצוגה",
+            "runtime": "זמן ריצה",
+            "widget": "ווידג'ט"
+          }
+        }
+      }
+    },
+    "errors": {
+      "avatar-accounts": "לא ניתן היה לעדכן את האווטאר של חשבון המערכת.",
+      "avatar-invalid-path": "נתיב האווטאר שנבחר אינו קובץ תמונה קריא.",
+      "avatar-load": "לא ניתן היה לטעון את התמונה שנבחרה. השתמש ב-PNG, JPEG, WebP, GIF, BMP או SVG.",
+      "avatar-write": "לא ניתן היה להכין את תמונת האווטאר לשמירה.",
+      "bar": {
+        "create": "לא ניתן היה ליצור סרגל.",
+        "delete": "לא ניתן היה למחוק את הסרגל.",
+        "move": "לא ניתן היה להזיז את הסרגל.",
+        "rename": "לא ניתן היה לשנות את שם הסרגל."
+      },
+      "batch-write": "לא ניתן היה לשמור חלק מההגדרות.",
+      "export-config": "ייצוא התצורה נכשל.",
+      "export-wallpaper-palette": "לא ניתן היה לשמור את פלטת הרקע כפלטה מותאמת אישית.",
+      "monitor-override": {
+        "create": "לא ניתן היה ליצור עקיפת צג.",
+        "delete": "לא ניתן היה למחוק את עקיפת הצג.",
+        "rename": "לא ניתן היה לשנות את שם עקיפת הצג."
+      },
+      "reset-page": "איפוס חלק מההגדרות נכשל.",
+      "support-report": "שמירת דוח תמיכה נכשלה.",
+      "sync-greeter": "לא ניתן היה לסנכרן מראה ל-Noctalia Greeter.",
+      "sync-greeter-timeout": "סנכרון Greeter עדיין ממתין לאישור מנהל מערכת. חפש הודעת polkit ב-TTY או במסוף, הפעל את סוכן ה-polkit בהגדרות האבטחה, או הפעל את pkexec ידנית.",
+      "sync-greeter-timeout-manual": "סנכרון Greeter עדיין דורש אישור מנהל מערכת. הפעל במסוף: pkexec noctalia-greeter-apply-appearance \"$XDG_RUNTIME_DIR/noctalia-greeter-sync\"",
+      "widget": {
+        "rename": "לא ניתן היה לשנות את שם הווידג'ט בעל השם."
+      },
+      "write": "שמירת ההגדרות נכשלה."
+    },
+    "export-config": {
+      "export": "ייצא",
+      "full-effective-description": "מייצא כל הגדרה פעילה, כולל ברירות מחדל מובנות; שימושי לבדיקה או לשיתוף תמונת מצב, אך מקבע במפורש את ברירות המחדל הנוכחיות",
+      "full-effective-save-title": "שמור תצורה אפקטיבית מלאה",
+      "full-effective-title": "תצורה אפקטיבית מלאה",
+      "merged-user-description": "משלב קובצי תצורה ועקיפות ממשק משתמש לקובץ TOML אחד; ברירות המחדל המובנות נשארות מרומזות",
+      "merged-user-save-title": "שמור תצורת משתמש משולבת",
+      "merged-user-title": "תצורת משתמש משולבת (מומלץ)",
+      "title": "ייצא תצורה"
+    },
+    "idle": {
+      "behavior": {
+        "add": "הוסף התנהגות",
+        "command-label": "פקודת המתנה",
+        "command-placeholder": "notify-send \"Idle\"",
+        "kind": {
+          "custom": "מותאם אישית",
+          "lock": "נעילה",
+          "lock-and-suspend": "נעל והשהה",
+          "screen-off": "מסך כבוי",
+          "suspend": "השהה"
+        },
+        "kind-section-label": "פעולה",
+        "name-label": "שם",
+        "name-placeholder": "idle-behavior",
+        "resume-command-label": "פקודת חידוש (Resume)",
+        "resume-command-placeholder": "noctalia:dpms-on",
+        "summary": "{name} · {seconds} שניות",
+        "summary-disabled-timeout": "{name} · פסק זמן מושבת",
+        "timeout-label": "פסק זמן בשניות",
+        "unnamed": "התנהגות ללא שם"
+      },
+      "live-status": {
+        "active": "פעיל",
+        "idle-for-one": "בהמתנה למשך שנייה 1",
+        "idle-for-seconds": "בהמתנה למשך {seconds} שניות"
+      }
+    },
+    "navigation": {
+      "groups": {
+        "audio": "שמע",
+        "automation": "אוטומציה",
+        "backdrop": "Backdrop",
+        "background": "רקע",
+        "battery": "סוללה",
+        "behavior": "התנהגות",
+        "brightness": "בהירות",
+        "built-in": "מובנה",
+        "calendar": "לוח שנה",
+        "capsules": "Capsules",
+        "clipboard": "לוח",
+        "community": "קהילה",
+        "control-center": "מרכז הבקרה",
+        "dead-zone": "שטח מת",
+        "directories": "תיקיות",
+        "effects": "אפקטים",
+        "filtering": "סינון",
+        "focus-styling": "עיצוב מיקוד",
+        "formats": "פורמטים",
+        "general": "כללי",
+        "grouping": "קיבוץ",
+        "home": "בית",
+        "idle": "המתנה",
+        "interface": "ממשק",
+        "keybinds": "קיצורי מקשים",
+        "kinds": "סוגים",
+        "launcher": "משגר",
+        "layout": "פריסה",
+        "lifecycle": "מחזור חיים",
+        "location": "מיקום",
+        "lock-screen": "מסך נעילה",
+        "media": "מדיה",
+        "monitor": "מנטר מערכת",
+        "monitor-polling": "מרווחי דגימה",
+        "monitor-thresholds": "ספי הדגשה",
+        "monitors": "צגים",
+        "motion": "תנועה",
+        "network": "רשת",
+        "night-light": "תאורת לילה",
+        "notifications": "התראות",
+        "osd": "OSD",
+        "overview": "סקירה",
+        "pinned-apps": "אפליקציות נעוצות",
+        "polkit": "Polkit",
+        "power": "צריכת חשמל",
+        "privacy-security": "פרטיות ואבטחה",
+        "profile": "פרופיל",
+        "screen-corners": "פינות מסך",
+        "screen-time": "זמן מסך",
+        "screenshot": "צילום מסך",
+        "security": "אבטחה",
+        "session-panel": "סשן",
+        "shape": "צורה",
+        "system": "מערכת",
+        "theme": "ערכת נושא",
+        "toasts": "Toasts",
+        "transition": "מעבר",
+        "user": "משתמש",
+        "wallpaper": "רקע",
+        "weather": "מזג אוויר",
+        "widget-list": "רשימת ווידג'טים",
+        "widgets": "ווידג'טים"
+      },
+      "sections": {
+        "appearance": "מראה",
+        "backdrop": "Backdrop",
+        "bar": "סרגל",
+        "control-center": "מרכז הבקרה",
+        "desktop": "שולחן עבודה",
+        "dock": "Dock",
+        "hooks": "Hooks",
+        "keybinds": "קיצורי מקשים",
+        "location": "מיקום",
+        "niri": "Niri",
+        "notifications": "התראות",
+        "osd": "OSD",
+        "panels": "חלוניות",
+        "plugins": "תוספים",
+        "popups": "חלונות קופצים",
+        "power": "צריכת חשמל",
+        "security": "אבטחה",
+        "services": "שירותים",
+        "shell": "מעטפת",
+        "system": "מערכת",
+        "templates": "תבניות",
+        "wallpaper": "רקע"
+      }
+    },
+    "notifications": {
+      "filter": {
+        "add": "הוסף מסנן",
+        "add-title": "הוסף מסנן התראות",
+        "allow-permanent": "אפשר קבוע",
+        "allowed-urgencies-label": "דחיפויות מורשות",
+        "flag": {
+          "history": "היסטוריה",
+          "permanent": "קבוע",
+          "sound": "צליל",
+          "toast": "toast"
+        },
+        "flags-label": "כאשר יש התאמה",
+        "match-label": "אפליקציה",
+        "match-placeholder": "שם אפליקציה, רשומת דסקטופ, או קטגוריה…",
+        "play-sound": "השמע צליל",
+        "save-history": "שמור להיסטוריה",
+        "show-toast": "הצג Toast",
+        "summary": "{match} · {flags}",
+        "summary-blocked": "{match} · נחסם",
+        "summary-disabled": "{match} · מושבת",
+        "unnamed": "מסנן ללא שם"
+      }
+    },
+    "options": {
+      "clipboard": {
+        "auto-paste": {
+          "ctrl-shift-v": "Ctrl+Shift+V",
+          "ctrl-v": "Ctrl+V",
+          "shift-insert": "Shift+Insert"
+        }
+      },
+      "control-center": {
+        "sidebar": {
+          "compact": "קומפקטי",
+          "full": "מלא",
+          "none": "ללא"
+        }
+      },
+      "dock-launcher-position": {
+        "end": "סוף",
+        "none": "ללא",
+        "start": "התחלה"
+      },
+      "edge": {
+        "bottom": "תחתון",
+        "left": "שמאל",
+        "right": "ימין",
+        "top": "עליון"
+      },
+      "font-weight": {
+        "bold": "מודגש (Bold)",
+        "book": "ספר (Book)",
+        "default": "ברירת מחדל (סרגל)",
+        "heavy": "כבד (Heavy)",
+        "light": "קל (Light)",
+        "medium": "בינוני (Medium)",
+        "regular": "רגיל (Regular)",
+        "semi-bold": "חצי מודגש (Semi Bold)",
+        "semi-light": "חצי קל (Semi Light)",
+        "thin": "דק (Thin)",
+        "ultra-bold": "מודגש מאוד (Ultra Bold)",
+        "ultra-heavy": "כבד מאוד (Ultra Heavy)",
+        "ultra-light": "קל מאוד (Ultra Light)"
+      },
+      "layer": {
+        "overlay": "Overlay",
+        "top": "עליונה"
+      },
+      "notification-urgency": {
+        "critical": "קריטי",
+        "low": "נמוך",
+        "normal": "רגיל"
+      },
+      "orientation": {
+        "horizontal": "אופקי",
+        "vertical": "אנכי"
+      },
+      "panel-position": {
+        "auto": "עקוב אחר הסרגל"
+      },
+      "screen-position": {
+        "bottom-center": "מרכז למטה",
+        "bottom-left": "שמאל למטה",
+        "bottom-right": "ימין למטה",
+        "center": "מרכז",
+        "center-left": "מרכז שמאלה",
+        "center-right": "מרכז ימינה",
+        "top-center": "מרכז למעלה",
+        "top-left": "שמאל למעלה",
+        "top-right": "ימין למעלה"
+      },
+      "shell": {
+        "panel-placement": {
+          "attached": "מוצמד",
+          "floating": "צף"
+        },
+        "panel-transparency": {
+          "glass": "זכוכית",
+          "soft": "רך",
+          "solid": "אטום"
+        },
+        "password-style": {
+          "filled-circles": "עיגולים מלאים",
+          "random-icons": "סמלים אקראיים"
+        },
+        "shadow-direction": {
+          "center": "מרכז",
+          "down": "מטה",
+          "down-left": "מטה שמאלה",
+          "down-right": "מטה ימינה",
+          "left": "שמאלה",
+          "right": "ימינה",
+          "up": "מעלה",
+          "up-left": "מעלה שמאלה",
+          "up-right": "מעלה ימינה"
+        }
+      },
+      "theme": {
+        "mode": {
+          "dark": "כהה",
+          "light": "בהיר"
+        },
+        "source": {
+          "built-in": "מובנה",
+          "community": "קהילה",
+          "custom": "מותאם אישית",
+          "wallpaper": "רקע"
+        }
+      },
+      "theme-role": {
+        "custom": "מותאם אישית…",
+        "default": "ברירת מחדל"
+      },
+      "wallpaper": {
+        "fill": {
+          "center": "מרכז",
+          "crop": "חתוך",
+          "fit": "התאם",
+          "repeat": "חזור",
+          "span": "פריסה (Span)",
+          "stretch": "מתח"
+        },
+        "order": {
+          "alphabetical": "אלפביתי",
+          "random": "אקראי"
+        },
+        "transition": {
+          "disc": "דיסק",
+          "fade": "עמעום",
+          "honeycomb": "כוורת",
+          "stripes": "פסים",
+          "wipe": "ניגוב",
+          "zoom": "זום"
+        }
+      },
+      "weather": {
+        "unit": {
+          "imperial": "אימפריאלי",
+          "metric": "מטרי"
+        }
+      }
+    },
+    "plugins": {
+      "panels": {
+        "open-near-click": {
+          "description": "פתח את החלונית קרוב לווידג'ט הסרגל שהפעיל אותה",
+          "label": "פתח קרוב ללחיצה"
+        },
+        "placement": {
+          "description": "הצמד את החלונית לסרגל או הצף אותה ליד קצה הסרגל",
+          "label": "מיקום"
+        },
+        "position": {
+          "description": "מיקום במסך כאשר החלונית צפה",
+          "label": "מיקום"
+        }
+      },
+      "plugins": {
+        "configure": "הגדר",
+        "deprecated": "מיושן",
+        "empty": "לא נמצאו תוספים. הוסף מקור, או בדוק את חיבור הרשת שלך.",
+        "loading": "טוען תוספים...",
+        "refreshing": "מרענן תוספים...",
+        "requires": "דורש: {dependencies}",
+        "requires-newer-noctalia": "דורש גרסה חדשה יותר של Noctalia",
+        "title": "תוספים"
+      },
+      "settings": {
+        "empty": "אין הגדרות זמינות."
+      },
+      "sources": {
+        "add": "הוסף מקור",
+        "add-title": "הוסף מקור תוספים",
+        "edit": "ערוך מקור",
+        "edit-title": "ערוך מקור תוספים",
+        "empty": "לא הוגדרו מקורות.",
+        "errors": {
+          "duplicate-name": "מקור עם מזהה זה כבר קיים.",
+          "invalid-name": "מזהה מקור חייב להשתמש באותיות, ספרות, '.', '_' או '-', ולהתחיל באות או ספרה.",
+          "location-required": "מיקום המקור נדרש."
+        },
+        "kind": {
+          "git": "Git",
+          "path": "נתיב"
+        },
+        "kind-label": "סוג",
+        "location-label": "מיקום",
+        "location-placeholder-git": "https://github.com/me/noctalia-plugins",
+        "location-placeholder-path": "~/dev/noctalia-plugins",
+        "name-label": "מזהה מקור",
+        "name-placeholder": "my-plugins",
+        "precedence-hint": "מקורות נמוכים יותר עוקפים מקורות גבוהים יותר כשהם מציעים את אותו תוסף.",
+        "remove": "הסר מקור",
+        "save": "שמור",
+        "title": "מקורות",
+        "update": "עדכן",
+        "update-on-startup": "עדכן בעת הפעלה"
+      }
+    },
+    "schema": {
+      "appearance": {
+        "animation-speed": {
+          "description": "מכפיל מהירות לכל האנימציות",
+          "label": "מהירות אנימציה"
+        },
+        "animations": {
+          "description": "הפעל או השבת אנימציות בממשק המשתמש",
+          "label": "אנימציות"
+        },
+        "app-icon-color": {
+          "description": "צבע הפלטה המשמש לצביעת סמלי אפליקציות",
+          "label": "צבע סמל אפליקציה"
+        },
+        "app-icon-colorize": {
+          "description": "צבע מחדש סמלי אפליקציות ברחבי המעטפת כדי שיתאימו לפלטה הפעילה",
+          "label": "צבע סמלי אפליקציות"
+        },
+        "builtin-palette": {
+          "description": "בחר פלטה מהקטלוג המובנה",
+          "label": "פלטה מובנית"
+        },
+        "community-palette": {
+          "description": "בחר פלטה מהקטלוג של הקהילה",
+          "label": "פלטת קהילה",
+          "search-placeholder": "חפש פלטות..."
+        },
+        "corner-roundness": {
+          "description": "קנה מידה לרדיוס הפינות על פני כל המכלים והפקדים במעטפת",
+          "label": "עיגול פינות"
+        },
+        "custom-palette": {
+          "description": "בחר פלטה מתוך ~/.config/noctalia/palettes/",
+          "label": "פלטה מותאמת אישית",
+          "search-placeholder": "חפש פלטות מותאמות אישית..."
+        },
+        "export-wallpaper-palette": {
+          "button": "שמור כפלטה מותאמת אישית",
+          "description": "שמור את הפלטה שנוצרה מהרקע הנוכחי כקובץ פלטה מותאם אישית לשימוש חוזר",
+          "label": "ייצא פלטת רקע"
+        },
+        "font-family": {
+          "description": "משפחת גופנים עבור ממשק המעטפת",
+          "label": "משפחת גופנים"
+        },
+        "global-shadow-alpha": {
+          "description": "אטימות הצל של משטחים גלובליים"
+        },
+        "global-shadow-direction": {
+          "description": "כיוון הטלת הצל ממשטחים"
+        },
+        "language": {
+          "description": "עקוף את זיהוי השפה האוטומטי",
+          "label": "שפה"
+        },
+        "palette-source": {
+          "description": "מהיכן לגזור את פלטת הצבעים",
+          "label": "מקור פלטה"
+        },
+        "theme-mode": {
+          "description": "בחר כהה, בהיר, או אוטומטי בהתבסס על שעות היום",
+          "label": "מצב תצוגה"
+        },
+        "ui-scale": {
+          "description": "שנה את קנה המידה של כל הממשק למעלה או למטה",
+          "label": "קנה מידה של הממשק"
+        },
+        "wallpaper-generation-scheme": {
+          "description": "בחר כיצד צבעי הרקע מומרים לפלטה",
+          "label": "סכמת יצירת פלטה מרקע"
+        }
+      },
+      "backdrop": {
+        "blur-intensity": {
+          "description": "עוצמת הטשטוש של הרקע האחורי",
+          "label": "עוצמת טשטוש"
+        },
+        "enabled": {
+          "description": "הפעל את הרקע האחורי (Backdrop)"
+        },
+        "tint-intensity": {
+          "description": "עוצמת הגוון של הרקע האחורי",
+          "label": "עוצמת גוון"
+        }
+      },
+      "bar": {
+        "auto-hide": {
+          "description": "הסתר את הסרגל אוטומטית כאשר אינו בשימוש"
+        },
+        "background-opacity": {
+          "description": "אטימות הרקע של הסרגל"
+        },
+        "border": {
+          "description": "תפקיד צבע לקו המתאר של הסרגל; נתמכים גם צבעי HEX קבועים",
+          "label": "גבול"
+        },
+        "border-width": {
+          "description": "רוחב קו המתאר הפנימי עבור הסרגל",
+          "label": "רוחב גבול"
+        },
+        "capsule-border": {
+          "description": "תפקיד צבע ברירת מחדל לקו המתאר של ה-Capsule; נתמכים גם צבעי HEX קבועים",
+          "label": "גבול Capsule"
+        },
+        "capsule-fill": {
+          "description": "תפקיד צבע ברירת מחדל לרקע ה-Capsule; נתמכים גם צבעי HEX קבועים",
+          "label": "רקע Capsule"
+        },
+        "capsule-foreground": {
+          "description": "תפקיד צבע ברירת מחדל לסמל ולתווית בתוך Capsules; נתמכים גם צבעי HEX קבועים",
+          "label": "חזית Capsule"
+        },
+        "capsule-opacity": {
+          "description": "אטימות רקע של ווידג'טי Capsule",
+          "label": "אטימות Capsule"
+        },
+        "capsule-padding": {
+          "description": "ריווח פנימי בתוך ווידג'טי Capsule",
+          "label": "ריווח פנימי Capsule"
+        },
+        "capsule-radius": {
+          "description": "רדיוס פינות ברירת מחדל עבור ווידג'טי Capsule, אזורי סביבות עבודה וקבוצות סביבות עבודה בשורת המשימות; השאר ריק לצורת גלולה אוטומטית, או הגדר ל-0 לפינות ישרות",
+          "label": "רדיוס Capsule"
+        },
+        "capsule-thickness": {
+          "description": "גודל ה-Capsule לאורך הסרגל כשבר מהעובי של הסרגל (1.0 ממלא את הסרגל)",
+          "label": "עובי Capsule"
+        },
+        "center-widgets": {
+          "description": "ווידג'טים במרכז הסרגל",
+          "label": "ווידג'טים במרכז"
+        },
+        "contact-shadow": {
+          "description": "מעבר צבע (gradient) כהה בין חלונית מוצמדת לסרגל כדי לרמז על עומק בקו החיבור"
+        },
+        "content-padding": {
+          "description": "ריווח פנימי בתוך אזור התוכן של הסרגל",
+          "label": "ריווח תוכן"
+        },
+        "content-scale": {
+          "description": "קנה מידה עבור תוכן הסרגל",
+          "label": "קנה מידה של תוכן"
+        },
+        "corner-bottom-left": {
+          "description": "רדיוס הפינה השמאלית התחתונה עבור הסרגל; ערכים שליליים יוצרים פינה קעורה כאשר פינה זו פונה הרחק מקצה המסך"
+        },
+        "corner-bottom-right": {
+          "description": "רדיוס הפינה הימנית התחתונה עבור הסרגל; ערכים שליליים יוצרים פינה קעורה כאשר פינה זו פונה הרחק מקצה המסך"
+        },
+        "corner-radius": {
+          "description": "רדיוס הפינות של הסרגל"
+        },
+        "corner-top-left": {
+          "description": "רדיוס הפינה השמאלית העליונה עבור הסרגל; ערכים שליליים יוצרים פינה קעורה כאשר פינה זו פונה הרחק מקצה המסך"
+        },
+        "corner-top-right": {
+          "description": "רדיוס הפינה הימנית העליונה עבור הסרגל; ערכים שליליים יוצרים פינה קעורה כאשר פינה זו פונה הרחק מקצה המסך"
+        },
+        "dead-zone-command": {
+          "description": "פקודת מעטפת להפעלה בלחיצה שמאלית בשולי הסרגל מחוץ לאזורי הווידג'טים",
+          "label": "לחיצה שמאלית"
+        },
+        "dead-zone-middle-command": {
+          "description": "פקודת מעטפת להפעלה בלחיצה אמצעית בשולי הסרגל מחוץ לאזורי הווידג'טים",
+          "label": "לחיצה אמצעית"
+        },
+        "dead-zone-right-command": {
+          "description": "פקודת מעטפת להפעלה בלחיצה ימנית; השאר ריק כדי לפתוח את מרכז הבקרה",
+          "label": "לחיצה ימנית"
+        },
+        "dead-zone-scroll-down-command": {
+          "description": "פקודת מעטפת להפעלה בגלילה למטה",
+          "label": "גלילה למטה"
+        },
+        "dead-zone-scroll-up-command": {
+          "description": "פקודת מעטפת להפעלה בגלילה למעלה",
+          "label": "גלילה למעלה"
+        },
+        "edge-margin": {
+          "description": "מרווח בין הסרגל לבין קצה המסך עליו הוא יושב; הגדר ל-0 פיקסלים כדי שיישב צמוד לקצה זה"
+        },
+        "enabled": {
+          "description": "הצג או הסתר סרגל זה"
+        },
+        "end-widgets": {
+          "description": "ווידג'טים בצד הסופי (ימין/למטה) של הסרגל",
+          "label": "ווידג'טים בסוף"
+        },
+        "ends-margin": {
+          "description": "מקצר את הסרגל משני קצותיו לאורכו; הגדר ל-0 פיקסלים לסרגל ברוחב או גובה מלא"
+        },
+        "font-family": {
+          "description": "גופן לווידג'טים של סרגל זה; השאר ריק כדי לרשת את הגופן הגלובלי; משפחת גופנים בווידג'ט עצמו תעקוף הגדרה זו",
+          "label": "משפחת גופנים"
+        },
+        "font-weight": {
+          "description": "משקל ברירת מחדל לתוויות ווידג'טים בסרגל זה.",
+          "label": "משקל גופן"
+        },
+        "layer": {
+          "description": "השתמש ב-Overlay כדי להציג את הסרגל מעל אפליקציות במסך מלא; חלוניות מוצמדות עוקבות אחר הסרגל",
+          "label": "שכבת Wayland"
+        },
+        "opposite-edge-margin": {
+          "description": "מרווח נוסף שמור בצד הפנימי של הסרגל, הרחק מקצה המסך; שימושי כאשר חלונות מוגדלים מתעלמים מהשוליים"
+        },
+        "panel-overlap": {
+          "description": "פיקסלים שחלונית מוצמדת חופפת לקצה הסרגל כדי להסתיר את התפר (כוונן אם אתה רואה קו או רווח)",
+          "label": "חפיפת חלונית"
+        },
+        "position": {
+          "description": "על איזה קצה מסך הסרגל יושב"
+        },
+        "reserve-space": {
+          "description": "דחוף חלונות הרחק מקצה הסרגל"
+        },
+        "shadow": {
+          "description": "הטל צל ממשטחים גלובליים מהסרגל"
+        },
+        "show-on-workspace-switch": {
+          "description": "חשוף בקצרה את הסרגל כאשר סביבת העבודה הפעילה משתנה",
+          "label": "הצג בעת מעבר סביבת עבודה"
+        },
+        "start-widgets": {
+          "description": "ווידג'טים בצד ההתחלתי (שמאל/למעלה) של הסרגל",
+          "label": "ווידג'טים בהתחלה"
+        },
+        "thickness": {
+          "description": "עובי הסרגל בפיקסלים",
+          "label": "עובי"
+        },
+        "widget-capsules": {
+          "description": "עטוף ווידג'טים ברקעי Capsule",
+          "label": "ווידג'טי Capsule"
+        },
+        "widget-color": {
+          "description": "תפקיד צבע ברירת מחדל לסמל ולתווית עבור ווידג'טים בסרגל זה; נתמכים גם צבעי HEX קבועים",
+          "label": "צבע ווידג'ט"
+        },
+        "widget-icon-color": {
+          "description": "עוקף את צבע הווידג'ט עבור סמלים בסרגל זה; נתמכים גם צבעי HEX קבועים",
+          "label": "צבע סמל ווידג'ט"
+        },
+        "widget-spacing": {
+          "description": "ריווח בין ווידג'טים בסרגל",
+          "label": "ריווח ווידג'טים"
+        }
+      },
+      "desktop": {
+        "screen-corners-enabled": {
+          "description": "עגל את פינות המסך עם שכבת על שחורה",
+          "label": "פינות מסך"
+        },
+        "screen-corners-size": {
+          "description": "רדיוס פינות המסך המעוגלות בפיקסלים",
+          "label": "גודל פינה"
+        },
+        "widgets": {
+          "description": "הצג ווידג'טים בשולחן העבודה",
+          "label": "ווידג'טים בשולחן העבודה"
+        },
+        "widgets-editor": {
+          "button": "הפעל/כבה עורך",
+          "description": "הוסף, הזז ושנה גודל של ווידג'טים בשולחן העבודה",
+          "label": "עורך ווידג'טים"
+        }
+      },
+      "dock": {
+        "active-icon-opacity": {
+          "description": "אטימות של סמל ה-Dock כשהוא בפוקוס",
+          "label": "אטימות סמל פעיל"
+        },
+        "active-icon-scale": {
+          "description": "קנה מידה של סמל ה-Dock כשהוא בפוקוס",
+          "label": "קנה מידה לסמל פעיל"
+        },
+        "active-monitor-only": {
+          "description": "הצג רק אפליקציות שפועלות בצג הפעיל",
+          "label": "בצג פעיל בלבד"
+        },
+        "auto-hide": {
+          "description": "הסתר את ה-Dock אוטומטית כאשר אינו בשימוש"
+        },
+        "background-opacity": {
+          "description": "אטימות הרקע של ה-Dock"
+        },
+        "corner-bottom-left": {
+          "description": "רדיוס הפינה השמאלית התחתונה עבור ה-Dock"
+        },
+        "corner-bottom-right": {
+          "description": "רדיוס הפינה הימנית התחתונה עבור ה-Dock"
+        },
+        "corner-radius": {
+          "description": "רדיוס הפינות של ה-Dock"
+        },
+        "corner-top-left": {
+          "description": "רדיוס הפינה השמאלית העליונה עבור ה-Dock"
+        },
+        "corner-top-right": {
+          "description": "רדיוס הפינה הימנית העליונה עבור ה-Dock"
+        },
+        "cross-axis-padding": {
+          "description": "ריווח פנימי לאורך ציר הרוחב של ה-Dock (בין סמלים לבין קצה המסך)"
+        },
+        "edge-margin": {
+          "description": "מרחק מקצה המסך הקרוב ביותר; ערכים חיוביים מציפים את ה-Dock הרחק ממנו"
+        },
+        "enabled": {
+          "description": "הצג או הסתר את ה-Dock"
+        },
+        "ends-margin": {
+          "description": "שוליים פנימיים מכל קצה של ה-Dock לאורך הציר המרכזי שלו"
+        },
+        "icon-size": {
+          "description": "גודל סמלי ה-Dock בפיקסלים",
+          "label": "גודל סמל"
+        },
+        "inactive-icon-opacity": {
+          "description": "אטימות של סמלי Dock שאינם בפוקוס",
+          "label": "אטימות סמל לא פעיל"
+        },
+        "inactive-icon-scale": {
+          "description": "קנה מידה של סמלי Dock שאינם בפוקוס",
+          "label": "קנה מידה לסמל לא פעיל"
+        },
+        "item-spacing": {
+          "description": "ריווח בין פריטים ב-Dock",
+          "label": "ריווח פריטים"
+        },
+        "launcher-icon": {
+          "description": "סמל Tabler המוצג על כפתור משגר ה-Dock",
+          "label": "סמל משגר"
+        },
+        "launcher-position": {
+          "description": "הצג כפתור משגר בהתחלה או בסוף של ה-Dock",
+          "label": "כפתור משגר"
+        },
+        "magnification": {
+          "description": "הגדל סמלים ב-Dock בסמוך למצביע, בסגנון macOS",
+          "label": "הגדלה"
+        },
+        "magnification-scale": {
+          "description": "מכפיל הגדלת סמל מקסימלי במרכז המצביע (1.0 משבית הגדלה)",
+          "label": "קנה מידה להגדלה"
+        },
+        "main-axis-padding": {
+          "description": "ריווח פנימי לאורך הציר המרכזי של ה-Dock (בין סמלים לקצוות הקצרים של ה-Capsule)"
+        },
+        "monitors": {
+          "description": "בחר באילו צגים להציג את ה-Dock (השאר ריק לכולם); סינון 'צג פעיל' חל בתוך צגים אלה",
+          "label": "צגים"
+        },
+        "pinned-apps": {
+          "description": "מזהי רשומות דסקטופ של אפליקציות נעוצות ב-Dock",
+          "label": "אפליקציות נעוצות"
+        },
+        "position": {
+          "description": "על איזה קצה מסך ה-Dock יושב"
+        },
+        "reserve-space": {
+          "description": "דחוף חלונות הרחק מקצה ה-Dock"
+        },
+        "shadow": {
+          "description": "הטל צל ממשטחים גלובליים מה-Dock"
+        },
+        "show-dots": {
+          "description": "הצג נקודות חלון פעיל לצד סמלים ב-Dock",
+          "label": "הצג נקודות"
+        },
+        "show-instance-count": {
+          "description": "הצג תג עם מספר המופעים הפתוחים",
+          "label": "הצג ספירת מופעים"
+        },
+        "show-running": {
+          "description": "הצג אפליקציות פועלות שאינן נעוצות",
+          "label": "הצג פועלות"
+        }
+      },
+      "hooks": {
+        "command-placeholder": "פקודת מעטפת או נתיב לסקריפט",
+        "events": {
+          "battery-charging": {
+            "description": "פקודה להפעלה כשהסוללה מתחילה להיטען",
+            "label": "בעת טעינת סוללה"
+          },
+          "battery-discharging": {
+            "description": "פקודה להפעלה כשהסוללה מתחילה להיפרק",
+            "label": "בעת פריקת סוללה"
+          },
+          "battery-percentage-changed": {
+            "description": "פקודה להפעלה כשאחוז הסוללה משתנה",
+            "label": "בעת שינוי אחוז הסוללה"
+          },
+          "battery-plugged": {
+            "description": "פקודה להפעלה כשהסוללה נטענת במלואה או ממתינה לטעינה",
+            "label": "בעת חיבור סוללה"
+          },
+          "bluetooth-disabled": {
+            "description": "פקודה להפעלה כש-Bluetooth מושבת",
+            "label": "בעת השבתת Bluetooth"
+          },
+          "bluetooth-enabled": {
+            "description": "פקודה להפעלה כש-Bluetooth מופעל",
+            "label": "בעת הפעלת Bluetooth"
+          },
+          "colors-changed": {
+            "description": "פקודה להפעלה כשפלטת הצבעים הפעילה משתנה",
+            "label": "בעת שינוי צבעים"
+          },
+          "logging-out": {
+            "description": "פקודה להפעלה לפני התנתקות",
+            "label": "בעת התנתקות"
+          },
+          "power-profile-changed": {
+            "description": "פקודה להפעלה כשפרופיל צריכת החשמל הפעיל של UPower/PPD משתנה",
+            "label": "בעת שינוי פרופיל צריכת חשמל"
+          },
+          "rebooting": {
+            "description": "פקודה להפעלה לפני הפעלה מחדש",
+            "label": "בעת הפעלה מחדש"
+          },
+          "session-locked": {
+            "description": "פקודה להפעלה כשהסשן ננעל",
+            "label": "בעת נעילת סשן"
+          },
+          "session-unlocked": {
+            "description": "פקודה להפעלה אחרי שהסשן שוחרר מנעילה",
+            "label": "בעת שחרור נעילת סשן"
+          },
+          "shutting-down": {
+            "description": "פקודה להפעלה לפני כיבוי",
+            "label": "בעת כיבוי"
+          },
+          "started": {
+            "description": "פקודה להפעלה אחרי הפעלת Noctalia",
+            "label": "בעת הפעלה"
+          },
+          "theme-mode-changed": {
+            "description": "פקודה להפעלה כשמצב התצוגה המפוענח משתנה בין בהיר לכהה",
+            "label": "בעת שינוי מצב תצוגה"
+          },
+          "wallpaper-changed": {
+            "description": "פקודה להפעלה כשהרקע משתנה; מספקת את NOCTALIA_WALLPAPER_PATH ו-NOCTALIA_WALLPAPER_CONNECTOR",
+            "label": "בעת שינוי רקע"
+          },
+          "wifi-disabled": {
+            "description": "פקודה להפעלה כש-Wi-Fi מושבת",
+            "label": "בעת השבתת Wi-Fi"
+          },
+          "wifi-enabled": {
+            "description": "פקודה להפעלה כש-Wi-Fi מופעל",
+            "label": "בעת הפעלת Wi-Fi"
+          }
+        }
+      },
+      "idle": {
+        "behaviors": {
+          "description": "פעולות המתנה מוגדרות מראש (נעילה, כיבוי צגים, השהיה) או פקודות מותאמות אישית, פסקי זמן, פעולות חידוש וסדר הפעלה",
+          "label": "התנהגויות"
+        },
+        "pre-action-fade": {
+          "description": "מספר שניות של עמעום מסך מלא לפני פקודת ההמתנה; השתמש ב-0 כדי להשבית",
+          "label": "עמעום בהמתנה"
+        }
+      },
+      "keybinds": {
+        "cancel": {
+          "description": "סגור חלונות קופצים, דחה חלוניות או בטל את הפעולה הנוכחית",
+          "label": "ביטול"
+        },
+        "down": {
+          "description": "הזז את הפוקוס או הבחירה שורה אחת למטה",
+          "label": "נווט למטה"
+        },
+        "left": {
+          "description": "הזז את הפוקוס או הבחירה שמאלה",
+          "label": "נווט שמאלה"
+        },
+        "right": {
+          "description": "הזז את הפוקוס או הבחירה ימינה",
+          "label": "נווט ימינה"
+        },
+        "tab-next": {
+          "description": "הזז את הפוקוס לפקד הבא",
+          "label": "התמקד בבא"
+        },
+        "tab-previous": {
+          "description": "הזז את הפוקוס לפקד הקודם",
+          "label": "התמקד בקודם"
+        },
+        "up": {
+          "description": "הזז את הפוקוס או הבחירה שורה אחת למעלה",
+          "label": "נווט למעלה"
+        },
+        "validate": {
+          "description": "אשר בחירות, הגש נתונים או הפעל את הפריט הממוקד",
+          "label": "אשר"
+        }
+      },
+      "lockscreen": {
+        "allow-empty-password": {
+          "description": "אפשר למקש Enter להגיש סיסמה ריקה; הפעל עבור מפתח אבטחה או התחברויות PAM ללא סיסמה; השאר כבוי כדי למנוע נעילות שגויות מלחיצות מקריות",
+          "label": "הגשת סיסמה ריקה"
+        },
+        "blur-intensity": {
+          "description": "עד כמה רקע מסך הנעילה מטושטש",
+          "label": "עוצמת טשטוש"
+        },
+        "blurred-desktop": {
+          "description": "השתמש בצילום של שולחן העבודה כרקע מסך הנעילה",
+          "label": "צילום שולחן עבודה"
+        },
+        "enabled": {
+          "description": "הפעל נעילת סשן, אינטגרציה עם logind ופעולות נעילה",
+          "label": "מסך נעילה"
+        },
+        "fingerprint": {
+          "description": "שחרור נעילה בעזרת קורא טביעות אצבע דרך fprintd, לצד הזנת סיסמה",
+          "label": "שחרור בטביעת אצבע"
+        },
+        "monitors": {
+          "description": "בחר באילו צגים יוצג מסך הנעילה; השאר ריק כדי להציג בכל הצגים",
+          "label": "צגים"
+        },
+        "tint-intensity": {
+          "description": "גוון צבע של שכבת פני השטח מעל רקע מסך הנעילה",
+          "label": "עוצמת גוון"
+        },
+        "wallpaper": {
+          "description": "תמונה מותאמת אישית לרקע מסך הנעילה; השאר ריק כדי להשתמש ברקע שולחן העבודה",
+          "label": "רקע",
+          "placeholder": "השתמש ברקע שולחן העבודה"
+        },
+        "widgets": {
+          "description": "הצג ווידג'טים הניתנים להגדרה במסך הנעילה",
+          "label": "ווידג'טים במסך הנעילה"
+        },
+        "widgets-editor": {
+          "button": "הפעל/כבה עורך",
+          "description": "הוסף, הזז ושנה גודל של ווידג'טים במסך הנעילה",
+          "label": "עורך ווידג'טים למסך הנעילה"
+        }
+      },
+      "notifications": {
+        "allowed-urgencies": {
+          "description": "הצג התראות חיצוניות רק ברמות הדחיפות שנבחרו",
+          "label": "דחיפויות מורשות"
+        },
+        "blacklist": {
+          "description": "הסתר שולחים תואמים (שם אפליקציה, רשומת דסקטופ, או קטגוריה)",
+          "label": "רשימה שחורה להתראות"
+        },
+        "blacklist-allow-critical": {
+          "description": "עדיין הצג התראות קריטיות משולחים ברשימה השחורה"
+        },
+        "collapse-on-dismiss": {
+          "description": "החלק הודעות Toast שנותרו כדי לסגור פערים כאשר אחת מהן נסגרת",
+          "label": "כווץ בעת סגירה"
+        },
+        "daemon": {
+          "description": "הפעל את סוכן ההתראות המובנה",
+          "label": "סוכן התראות"
+        },
+        "filters": {
+          "description": "כללים לפי שולח עבור Toasts, היסטוריה וצלילים; המסנן הפעיל הראשון שתואם יופעל",
+          "label": "מסנני התראות"
+        },
+        "layer": {
+          "description": "השתמש ב-Overlay כדי להציג הודעות Toast של התראות מעל אפליקציות במסך מלא.",
+          "label": "שכבת Wayland"
+        },
+        "monitors": {
+          "description": "בחר באילו צגים יוצגו הודעות Toast של התראות; השאר ריק כדי להציג בכל הצגים",
+          "label": "צגים"
+        },
+        "offset-x": {
+          "description": "שוליים אופקיים מוחלטים מקצה המסך או הסרגל",
+          "label": "שוליים אופקיים"
+        },
+        "offset-y": {
+          "description": "שוליים אנכיים מוחלטים מקצה המסך או הסרגל",
+          "label": "שוליים אנכיים"
+        },
+        "position": {
+          "description": "מיקום במסך עבור הודעות Toast של התראות",
+          "label": "מיקום במסך"
+        },
+        "scale": {
+          "description": "קנה מידה להודעות Toast של התראות יחסית לקנה המידה של ממשק המעטפת",
+          "label": "גודל"
+        },
+        "show-actions": {
+          "description": "הצג כפתורי פעולה בתוך הודעות Toast של התראות; כשהאפשרות כבויה, לחיצה על ה-Toast מפעילה את פעולת ברירת המחדל שלה",
+          "label": "הצג כפתורי פעולה"
+        },
+        "show-app-name": {
+          "description": "הצג את שם האפליקציה השולחת בהודעות Toast של התראות",
+          "label": "הצג שם אפליקציה"
+        },
+        "toast-opacity": {
+          "description": "אטימות הרקע של הודעות Toast של התראות",
+          "label": "אטימות רקע"
+        }
+      },
+      "panels": {
+        "borders": {
+          "description": "צייר קו מתאר על חלוניות וכרטיסיות אזורים בתוך חלוניות",
+          "label": "גבולות"
+        },
+        "control-center-sidebar": {
+          "description": "בחר כיצד להציג את סרגל הצד",
+          "label": "סרגל צד"
+        },
+        "control-center-sidebar-section": {
+          "description": "בעת פתיחת כרטיסייה ספציפית (שמע, מדיה וכו')",
+          "label": "סרגל צד בעת פתיחת כרטיסייה"
+        },
+        "control-center-width": {
+          "description": "רוחב חלונית מרכז הבקרה בפיקסלים (מצבים קומפקטיים וללא סרגל צד מוקטנים מרוחב זה)",
+          "label": "רוחב מרכז הבקרה"
+        },
+        "floating-offset": {
+          "description": "מרווח בפיקסלים בין חלונית צפה או מנותקת לבין קצה הסרגל",
+          "label": "היסט חלונית צפה"
+        },
+        "home-shortcuts": {
+          "description": "בחר עד שישה כפתורי קיצור דרך לכרטיסיית הבית",
+          "label": "קיצורי דרך בבית"
+        },
+        "launcher-app-grid": {
+          "description": "הצג רשת של סמלי אפליקציות עם תוויות תחתיהם כאשר התוצאות הן אפליקציות בלבד",
+          "label": "תצוגת רשת אפליקציות"
+        },
+        "launcher-categories": {
+          "description": "הצג מסנני קטגוריות במשגר; חשוף עם F6, ואז דפדף בעזרת F6 ו-Shift+F6",
+          "label": "הצג קטגוריות"
+        },
+        "launcher-compact": {
+          "description": "השתמש בסמלים קטנים יותר ושורות תוצאות צפופות יותר",
+          "label": "שורות קומפקטיות"
+        },
+        "launcher-reset-usage": {
+          "button": "אפס",
+          "description": "נקה את ספירת ההפעלות וההיסטוריה של שימוש אחרון המשמשים למיון במשגר",
+          "label": "אפס נתוני שימוש"
+        },
+        "launcher-session-search": {
+          "description": "כלול פעולות סשן (נעילה, השהיה, הפעלה מחדש, כיבוי, התנתקות) בחיפושים כלליים במשגר, לא רק לאחר קידומת session/",
+          "label": "הפעל חיפוש סשן"
+        },
+        "launcher-show-icons": {
+          "description": "הצג סמלי אפליקציות בתוצאות המשגר",
+          "label": "הצג סמלי אפליקציות"
+        },
+        "launcher-sort-by-usage": {
+          "description": "קדם אפליקציות בשימוש תדיר לראש הרשימה והצג מסנן קטגוריית 'בשימוש לאחרונה'",
+          "label": "מיין לפי שימוש"
+        },
+        "open-near-click-clipboard": {
+          "description": "מקם את חלונית הלוח ליד לחיצת הסרגל במקום למרכז אותה לאורכו",
+          "label": "פתח קרוב ללחיצה"
+        },
+        "open-near-click-control-center": {
+          "description": "מקם את חלונית מרכז הבקרה ליד לחיצת הסרגל במקום למרכז אותה לאורכו",
+          "label": "פתח קרוב ללחיצה"
+        },
+        "open-near-click-launcher": {
+          "description": "מקם את חלונית המשגר ליד לחיצת הסרגל במקום למרכז אותה לאורכו",
+          "label": "פתח קרוב ללחיצה"
+        },
+        "open-near-click-session": {
+          "description": "מקם את חלונית תפריט הסשן ליד לחיצת הסרגל במקום למרכז אותה לאורכו",
+          "label": "פתח קרוב ללחיצה"
+        },
+        "open-near-click-wallpaper": {
+          "description": "מקם את חלונית בורר הרקעים ליד לחיצת הסרגל במקום למרכז אותה לאורכו",
+          "label": "פתח קרוב ללחיצה"
+        },
+        "placement-clipboard": {
+          "description": "בחר אם הלוח נצמד לסרגל או צף במיקום מסך נבחר",
+          "label": "מיקום"
+        },
+        "placement-control-center": {
+          "description": "בחר אם מרכז הבקרה נצמד לסרגל או צף במיקום מסך נבחר",
+          "label": "מיקום"
+        },
+        "placement-launcher": {
+          "description": "בחר אם המשגר נצמד לסרגל או צף במיקום מסך נבחר",
+          "label": "מיקום"
+        },
+        "placement-polkit": {
+          "description": "בחר אם בקשת ה-polkit נצמדת לסרגל או צפה במיקום מסך נבחר",
+          "label": "מיקום"
+        },
+        "placement-session": {
+          "description": "בחר אם תפריט הסשן נצמד לסרגל או צף במיקום מסך נבחר",
+          "label": "מיקום"
+        },
+        "placement-wallpaper": {
+          "description": "בחר אם בורר הרקעים נצמד לסרגל או צף במיקום מסך נבחר",
+          "label": "מיקום"
+        },
+        "position-clipboard": {
+          "description": "היכן הלוח צף במסך — 'עקוב אחר הסרגל' שומר אותו קרוב לסרגל",
+          "label": "מיקום"
+        },
+        "position-control-center": {
+          "description": "היכן מרכז הבקרה צף במסך — 'עקוב אחר הסרגל' שומר אותו קרוב לסרגל",
+          "label": "מיקום"
+        },
+        "position-launcher": {
+          "description": "היכן המשגר צף במסך — 'עקוב אחר הסרגל' שומר אותו קרוב לסרגל",
+          "label": "מיקום"
+        },
+        "position-polkit": {
+          "description": "היכן בקשת ה-polkit צפה במסך — 'עקוב אחר הסרגל' שומר אותה קרוב לסרגל",
+          "label": "מיקום"
+        },
+        "position-session": {
+          "description": "היכן תפריט הסשן צף במסך — 'עקוב אחר הסרגל' שומר אותו קרוב לסרגל",
+          "label": "מיקום"
+        },
+        "position-wallpaper": {
+          "description": "היכן בורר הרקעים צף במסך — 'עקוב אחר הסרגל' שומר אותו קרוב לסרגל",
+          "label": "מיקום"
+        },
+        "shadow": {
+          "description": "הטל צל ממשטחים גלובליים ממשטחי החלוניות"
+        },
+        "transparency-mode": {
+          "description": "סגנון הזכוכית של החלונית, כולל אטימות חלונית צפה ושקיפות כרטיסיות",
+          "label": "שקיפות"
+        }
+      },
+      "power": {
+        "session-actions": {
+          "description": "רשומות תפריט הפעלה, סדר, פקודות מותאמות אישית וסמלים",
+          "label": "רשומות"
+        }
+      },
+      "services": {
+        "audio-overdrive": {
+          "description": "אפשר עוצמת שמע מעל 100%",
+          "label": "Overdrive שמע"
+        },
+        "calendar": {
+          "description": "הצג אירועים מחשבונות לוח השנה המקוונים שלך",
+          "label": "לוח שנה"
+        },
+        "calendar-add": {
+          "button": "הוסף חשבון",
+          "description": "הוסף חשבונות iCloud, CalDAV, או Google",
+          "label": "חשבונות לוח שנה"
+        },
+        "calendar-edit": {
+          "button": "ערוך",
+          "description": "עדכן חשבון לוח שנה זה"
+        },
+        "calendar-refresh-interval": {
+          "description": "באיזו תדירות לסנכרן אירועי לוח שנה (בדקות)",
+          "label": "מרווח רענון"
+        },
+        "day-temperature": {
+          "description": "טמפרטורת צבע במהלך היום (קלווין)",
+          "label": "טמפרטורת יום"
+        },
+        "ddcutil": {
+          "description": "שלוט בבהירות צג חיצוני דרך DDC/CI",
+          "label": "DDC/CI (ddcutil)",
+          "requires-ddcutil": "התקן ddcutil כדי לאפשר בקרת בהירות DDC/CI"
+        },
+        "force-night-light": {
+          "description": "החל תאורת לילה תמיד ללא קשר לשעה",
+          "label": "הפעל תמיד תאורת לילה"
+        },
+        "latitude": {
+          "description": "קו רוחב ידני ללוח זמני זריחה/שקיעה, משמש כאשר איתור אוטומטי וכתובת כבויים",
+          "label": "קו רוחב"
+        },
+        "location-address": {
+          "description": "עיר או כתובת לאיתור, משמש כאשר איתור אוטומטי כבוי",
+          "label": "כתובת",
+          "placeholder": "עיר, מדינה"
+        },
+        "location-auto-locate": {
+          "description": "זהה את מיקומך באופן אוטומטי מכתובת ה-IP שלך",
+          "label": "איתור אוטומטי (IP)"
+        },
+        "longitude": {
+          "description": "קו אורך ידני ללוח זמני זריחה/שקיעה, משמש כאשר איתור אוטומטי וכתובת כבויים",
+          "label": "קו אורך"
+        },
+        "minimum-brightness": {
+          "description": "מנע מהמסך להחשיך לחלוטין",
+          "label": "בהירות מינימלית"
+        },
+        "mpris-blacklist": {
+          "description": "נגנים מהם יש להתעלם עבור בקרות מדיה ו'מתנגן כעת'",
+          "label": "רשימה שחורה לנגני MPRIS"
+        },
+        "night-light": {
+          "description": "הסט צבעי מסך לגוונים חמים יותר בלילה",
+          "label": "תאורת לילה",
+          "requires-gamma-control": "הקומפוזיטור אינו תומך בבקרת גמא"
+        },
+        "night-temperature": {
+          "description": "טמפרטורת צבע בלילה (קלווין)",
+          "label": "טמפרטורת לילה"
+        },
+        "notification-sound": {
+          "description": "קובץ קול שישמש למשוב התראות",
+          "label": "צליל התראה",
+          "placeholder": "/path/to/sound.wav"
+        },
+        "shell-sounds": {
+          "description": "השמע אפקטים קוליים לאירועי מעטפת",
+          "label": "צלילי מעטפת"
+        },
+        "sound-volume": {
+          "description": "עוצמת שמע עבור אפקטים קוליים של המעטפת",
+          "label": "עוצמת צליל"
+        },
+        "sunrise": {
+          "description": "זמן זריחה ידני בתבנית HH:MM, משמש כאשר לא הוגדר מיקום",
+          "label": "זריחה"
+        },
+        "sunset": {
+          "description": "זמן שקיעה ידני בתבנית HH:MM, משמש כאשר לא הוגדר מיקום",
+          "label": "שקיעה"
+        },
+        "system-monitor": {
+          "cpu-poll": {
+            "description": "שניות בין דגימות שימוש ב-CPU, טמפרטורת CPU וממוצע עומס (0 משבית)",
+            "label": "מרווח דגימת CPU"
+          },
+          "description": "דגום סטטיסטיקות של CPU, זיכרון, רשת, עומס, טמפרטורה ודיסק",
+          "disk-poll": {
+            "description": "שניות בין דגימות שימוש בדיסק ושימוש ב-Swap (0 משבית)",
+            "label": "מרווח דגימת דיסק"
+          },
+          "gpu-poll": {
+            "description": "שניות בין דגימות טמפרטורת GPU ו-VRAM. 0 משבית זאת (ברירת מחדל), מה שמונע הערת GPU חיצוני; 5 הוא מרווח טוב אם תפעיל זאת",
+            "label": "מרווח דגימת GPU"
+          },
+          "label": "מנטר מערכת",
+          "memory-poll": {
+            "description": "שניות בין דגימות שימוש ב-RAM (0 משבית)",
+            "label": "מרווח דגימת זיכרון"
+          },
+          "network-poll": {
+            "description": "שניות בין דגימות תעבורת רשת (0 משבית)",
+            "label": "מרווח דגימת רשת"
+          },
+          "stats": {
+            "cpu-temp": "CPU Temp",
+            "cpu-usage": "שימוש ב-CPU",
+            "disk-usage": "שימוש בדיסק",
+            "gpu-temp": "GPU Temp",
+            "gpu-usage": "שימוש ב-GPU",
+            "gpu-vram": "GPU VRAM",
+            "network-rx": "הורדה",
+            "network-tx": "העלאה",
+            "ram-usage": "שימוש ב-RAM",
+            "swap-usage": "שימוש ב-Swap"
+          },
+          "threshold": {
+            "description": "סף פעילות (שמאל) וסף קריטי (ימין)",
+            "label": "{stat}"
+          }
+        },
+        "volume-change-sound": {
+          "description": "קובץ קול שישמש למשוב עוצמת שמע",
+          "label": "צליל שינוי עוצמת שמע",
+          "placeholder": "/path/to/sound.wav"
+        },
+        "weather": {
+          "description": "הפעל את שירות מזג האוויר",
+          "label": "מזג אוויר"
+        },
+        "weather-effects": {
+          "description": "הצג אפקטים חזותיים למזג האוויר",
+          "label": "אפקטי מזג אוויר"
+        },
+        "weather-refresh-interval": {
+          "description": "באיזו תדירות לרענן נתוני מזג אוויר (בדקות)",
+          "label": "מרווח רענון"
+        },
+        "weather-unit": {
+          "description": "מערכת יחידות לתצוגת מזג אוויר",
+          "label": "יחידות"
+        }
+      },
+      "shared": {
+        "auto-hide": {
+          "label": "הסתרה אוטומטית"
+        },
+        "background-opacity": {
+          "label": "אטימות רקע"
+        },
+        "contact-shadow": {
+          "label": "צל חיבור"
+        },
+        "corner-bottom-left": {
+          "label": "רדיוס שמאלי תחתון"
+        },
+        "corner-bottom-right": {
+          "label": "רדיוס ימני תחתון"
+        },
+        "corner-radius": {
+          "label": "רדיוס פינה"
+        },
+        "corner-top-left": {
+          "label": "רדיוס שמאלי עליון"
+        },
+        "corner-top-right": {
+          "label": "רדיוס ימני עליון"
+        },
+        "cross-axis-padding": {
+          "label": "ריווח פנימי ציר רוחב"
+        },
+        "edge-margin": {
+          "label": "שולי קצה"
+        },
+        "enabled": {
+          "label": "מופעל"
+        },
+        "ends-margin": {
+          "label": "שולי קצוות"
+        },
+        "main-axis-padding": {
+          "label": "ריווח פנימי ציר מרכזי"
+        },
+        "opposite-edge-margin": {
+          "label": "שולי קצה נגדי"
+        },
+        "position": {
+          "label": "מיקום"
+        },
+        "reserve-space": {
+          "label": "שמור מרחב"
+        },
+        "shadow": {
+          "label": "צל"
+        },
+        "shadow-alpha": {
+          "label": "אטימות צל"
+        },
+        "shadow-direction": {
+          "label": "כיוון צל"
+        }
+      },
+      "shell": {
+        "avatar-path": {
+          "description": "נתיב לתמונת אווטאר מותאמת אישית; תמונות גדולות נחתכות ומשנות גודל אוטומטית",
+          "label": "נתיב אווטאר",
+          "placeholder": "/path/to/avatar.png"
+        },
+        "clipboard-auto-paste": {
+          "description": "הדבק בחירות לוח באופן אוטומטי",
+          "label": "הדבקה אוטומטית מהלוח"
+        },
+        "clipboard-confirm-clear-history": {
+          "description": "שאל לפני ניקוי היסטוריית הלוח או מחיקת רשומה לא נעוצה מהחלונית; כשהאפשרות כבויה, פעולות אלה יחולו באופן מיידי (רשומות נעוצות עדיין ישאלו לפני מחיקה)",
+          "label": "אישור ניקוי היסטוריה"
+        },
+        "clipboard-enabled": {
+          "description": "הפעל היסטוריית לוח, את חלונית הלוח, ושילוב העתק/הדבק",
+          "label": "לוח"
+        },
+        "clipboard-history-max-entries": {
+          "description": "מספר מירבי של רשומות לא נעוצות שיישמרו בהיסטוריית הלוח",
+          "label": "גודל היסטוריה"
+        },
+        "clipboard-image-action": {
+          "description": "פקודה להפעלה מרשומות תמונה בלוח; השתמש ב-{path} עבור נתיב הקובץ, ב-{stdin} כדי לסמן את מיקום ה-stdin, או השמט את {path} כדי להזרים דרך צינור (pipe) באופן אוטומטי",
+          "label": "פקודת פעולת תמונה",
+          "placeholder": "gimp {path} או satty -f -"
+        },
+        "date-format": {
+          "description": "תבנית תאריך ברירת מחדל עבור ממשק המעטפת ללא הגדרה משלו",
+          "label": "תבנית תאריך"
+        },
+        "greeter-sync-privilege-command": {
+          "description": "החלף את pkexec/run0 עבור סנכרון Greeter; נתיב יישום השינויים וספריית ההכנה יצורפו באופן אוטומטי. לדוגמה: ghostty -e pkexec",
+          "label": "פקודת הרשאה לסנכרון Greeter"
+        },
+        "launch-apps-as-systemd-services": {
+          "description": "מפעיל אפליקציות בשירותי systemd נפרדים כך שלא יחלקו את ה-cgroup של Noctalia",
+          "label": "הפעל אפליקציות כשירותי systemd"
+        },
+        "middle-click-opens-widget-settings": {
+          "description": "פתח הגדרות של ווידג'ט מהסרגל בלחיצה אמצעית",
+          "label": "לחיצה אמצעית פותחת הגדרות ווידג'ט"
+        },
+        "niri-overview-type-to-launch": {
+          "description": "פתח את המשגר בעת הקלדה בסקירת niri; משתמש במשטח מיקוד מקלדת קטן בזמן שהסקירה פתוחה",
+          "label": "הקלד כדי להפעיל"
+        },
+        "offline-mode": {
+          "description": "חסום את כל בקשות הרשת היוצאות",
+          "label": "מצב לא מקוון"
+        },
+        "osd-background-opacity": {
+          "description": "אטימות רקע של חלונות קופצים מסוג OSD",
+          "label": "אטימות רקע"
+        },
+        "osd-kinds-bluetooth": {
+          "description": "הצג חלון קופץ מסוג OSD כאשר Bluetooth מופעל או מושבת",
+          "label": "Bluetooth"
+        },
+        "osd-kinds-brightness": {
+          "description": "הצג חלון קופץ מסוג OSD כאשר בהירות התצוגה משתנה",
+          "label": "בהירות"
+        },
+        "osd-kinds-caffeine": {
+          "description": "הצג חלון קופץ מסוג OSD כאשר מצב ה-Caffeine (מעכב המתנה) משתנה",
+          "label": "Caffeine"
+        },
+        "osd-kinds-dnd": {
+          "description": "הצג חלון קופץ מסוג OSD כאשר 'נא לא להפריע' מופעל או מושבת",
+          "label": "נא לא להפריע"
+        },
+        "osd-kinds-keyboard-layout": {
+          "description": "הצג חלון קופץ מסוג OSD כאשר פריסת המקלדת משתנה",
+          "label": "פריסת מקלדת"
+        },
+        "osd-kinds-lock-keys": {
+          "description": "הצג חלונות קופצים מסוג OSD עבור שינויים ב-Caps Lock, Num Lock, ו-Scroll Lock",
+          "label": "מקשי נעילה"
+        },
+        "osd-kinds-media": {
+          "description": "הצג חלון קופץ מסוג OSD כאשר רצועה חדשה מתחילה להתנגן",
+          "label": "מתנגן כעת"
+        },
+        "osd-kinds-nightlight": {
+          "description": "הצג חלון קופץ מסוג OSD כאשר תאורת הלילה מופעלת או מושבתת",
+          "label": "תאורת לילה"
+        },
+        "osd-kinds-power-profile": {
+          "description": "הצג חלון קופץ מסוג OSD כאשר פרופיל צריכת החשמל משתנה",
+          "label": "פרופיל צריכת חשמל"
+        },
+        "osd-kinds-privacy": {
+          "description": "הצג חלון קופץ מסוג OSD כאשר צילום מיקרופון, מצלמה, או שיתוף מסך מתחיל או נפסק",
+          "label": "פרטיות"
+        },
+        "osd-kinds-volume": {
+          "description": "הצג חלונות קופצים מסוג OSD כאשר עוצמת השמע משתנה; השתמש בהגדרות מתקדמות כדי לשלוט בפלט ובקלט בנפרד",
+          "label": "עוצמת שמע"
+        },
+        "osd-kinds-volume-input": {
+          "description": "הצג חלון קופץ מסוג OSD כאשר עוצמת הקלט (מיקרופון) משתנה",
+          "label": "עוצמת קלט"
+        },
+        "osd-kinds-volume-output": {
+          "description": "הצג חלון קופץ מסוג OSD כאשר עוצמת הפלט (רמקול) משתנה",
+          "label": "עוצמת פלט"
+        },
+        "osd-kinds-wifi": {
+          "description": "הצג חלון קופץ מסוג OSD כאשר Wi-Fi מופעל או מושבת",
+          "label": "Wi-Fi"
+        },
+        "osd-monitors": {
+          "description": "בחר באילו צגים יוצגו חלונות קופצים מסוג OSD; השאר ריק כדי להציג בכל הצגים",
+          "label": "צגים"
+        },
+        "osd-offset-x": {
+          "description": "שוליים אופקיים מוחלטים מקצה המסך",
+          "label": "שוליים אופקיים"
+        },
+        "osd-offset-y": {
+          "description": "שוליים אנכיים מוחלטים מקצה המסך",
+          "label": "שוליים אנכיים"
+        },
+        "osd-orientation": {
+          "description": "כיוון הפריסה עבור חלונות קופצים מסוג OSD",
+          "label": "כיווניות"
+        },
+        "osd-position": {
+          "description": "מיקום במסך עבור חלונות קופצים מסוג OSD",
+          "label": "מיקום במסך"
+        },
+        "osd-position-vertical": {
+          "description": "מיקום במסך כאשר כיוון המחוון הוא אנכי",
+          "label": "מיקום אנכי"
+        },
+        "osd-scale": {
+          "description": "קנה מידה עבור חלונות קופצים מסוג OSD יחסית לקנה המידה של ממשק המעטפת (1.0 שומר על הגודל הרגיל)",
+          "label": "קנה מידה"
+        },
+        "password-style": {
+          "description": "סגנון חזותי להסתרת קלט סיסמה",
+          "label": "סגנון סיסמה"
+        },
+        "polkit-agent": {
+          "description": "הפעל את סוכן האימות המובנה",
+          "label": "סוכן Polkit"
+        },
+        "privacy-cam-filter-regex": {
+          "description": "ביטוי רגולרי (Regex) לאפליקציות מצלמה שיש להתעלם מהן במחווני פרטיות וב-OSD",
+          "label": "מסנן מצלמה Regex"
+        },
+        "privacy-mic-filter-regex": {
+          "description": "ביטוי רגולרי (Regex) לאפליקציות מיקרופון שיש להתעלם מהן במחווני פרטיות וב-OSD",
+          "label": "מסנן מיקרופון Regex"
+        },
+        "screen-time-enabled": {
+          "description": "עקוב אחר שימוש לפי אפליקציה והצג זאת במרכז הבקרה",
+          "label": "זמן מסך"
+        },
+        "screen-time-reset": {
+          "button": "אפס",
+          "description": "נקה היסטוריית שימוש שנשמרה לאפליקציות בחזית",
+          "label": "אפס נתוני זמן מסך"
+        },
+        "screenshot-confirm-region": {
+          "description": "לאחר ציור אזור, השאר את השכבה פתוחה עד שתאשר עם Enter או Space",
+          "label": "אשר אזור"
+        },
+        "screenshot-copy-to-clipboard": {
+          "description": "הצב את קובץ ה-PNG המצולם על בחירת הלוח",
+          "label": "העתק ללוח"
+        },
+        "screenshot-directory": {
+          "description": "תיקייה עבור קובצי PNG שנשמרו; השאר ריק כדי להשתמש ב-~/Pictures",
+          "label": "תיקיית פלט",
+          "placeholder": "~/Pictures"
+        },
+        "screenshot-filename-pattern": {
+          "description": "תבנית strftime ללא סיומת (מצורפת .png); השתמש ב-%s עבור תקופת unix",
+          "label": "תבנית שם קובץ"
+        },
+        "screenshot-freeze-screen": {
+          "description": "צלם את שולחן העבודה לפני בחירת אזור כך שתוכן בתנועה יישאר נייח",
+          "label": "הקפא מסך"
+        },
+        "screenshot-pipe-command": {
+          "description": "פקודה המופעלת כ- /bin/sh -lc עם ה-PNG ב-stdin; מיועד לאפליקציות הערות או העלאה (לדוגמה: swappy -f - או satty -f -)",
+          "label": "פקודת צינור (Pipe)",
+          "placeholder": "swappy -f -"
+        },
+        "screenshot-pipe-to-command": {
+          "description": "שלח את קובץ ה-PNG המצולם לפקודת מעטפת ב-stdin",
+          "label": "הזרם לפקודה"
+        },
+        "screenshot-save-to-file": {
+          "description": "כתוב צילומי מסך כקובצי PNG לתיקיית הפלט",
+          "label": "שמור לקובץ"
+        },
+        "show-location": {
+          "description": "הצג שם מיקום בווידג'טים של מזג אוויר",
+          "label": "הצג מיקום"
+        },
+        "sync-greeter": {
+          "button": "סנכרן כעת",
+          "description": "העתק את הרקע והצבעים הנוכחיים אל Noctalia Greeter (דורש אישור מנהל מערכת)",
+          "label": "Noctalia Greeter"
+        },
+        "telemetry": {
+          "description": "שולח פינג הפעלה אנונימי קטן עם גרסה, מערכת הפעלה, קומפוזיטור, רזולוציות מסך, RAM וקנה מידה של ממשק המשתמש",
+          "label": "פינג הפעלה אנונימי"
+        },
+        "time-format": {
+          "description": "תבנית שעה ברירת מחדל עבור ממשק המעטפת ללא הגדרה משלו",
+          "label": "תבנית שעה"
+        }
+      },
+      "system": {
+        "battery-device-warning-threshold": {
+          "description": "עקוף את סף אזהרת הסוללה עבור מכשיר זה; הגדר ל-0 כדי להשבית אזהרות למכשיר זה",
+          "label": "סף אזהרה עבור {device}"
+        },
+        "battery-warning-threshold": {
+          "description": "אחוז סוללת מערכת שבו או מתחתיו המעטפת תשלח התראת סוללה חלשה וווידג'טי סוללה ישתמשו בצבע האזהרה שלהם; הגדר ל-0 כדי להשבית",
+          "label": "סף אזהרת סוללה"
+        }
+      },
+      "templates": {
+        "builtin-ids": {
+          "description": "בחר תבניות אפליקציה מובנות שייווצרו בכל שינוי ערכת נושא",
+          "empty": "אין תבניות מובנות זמינות.",
+          "label": "תבניות מובנות"
+        },
+        "community-ids": {
+          "description": "בחר תבניות קהילה במטמון שייווצרו בכל שינוי ערכת נושא",
+          "empty": "עדיין אין תבניות קהילה זמינות. תחילה הפעל תבניות קהילה ורענן את הקטלוג.",
+          "label": "תבניות קהילה"
+        },
+        "enable-builtins": {
+          "description": "השתמש בקטלוג המובנה של תבניות ערכות נושא לאפליקציות",
+          "label": "הפעל תבניות מובנות"
+        },
+        "enable-community-templates": {
+          "description": "הורד והחל תבניות מהקטלוג של הקהילה",
+          "label": "הפעל תבניות קהילה"
+        }
+      },
+      "wallpaper": {
+        "automation": {
+          "description": "החלף רקעים באופן אוטומטי על פי טיימר",
+          "label": "החלפה אוטומטית"
+        },
+        "automation-interval": {
+          "description": "שניות בין שינויי רקע",
+          "label": "מרווח החלפה"
+        },
+        "automation-order": {
+          "description": "בחר רקעים באקראי או לפי סדר אלפביתי",
+          "label": "סדר"
+        },
+        "automation-recursive": {
+          "description": "חפש רקעים גם בתת-תיקיות",
+          "label": "כלול תת-תיקיות"
+        },
+        "directory": {
+          "description": "תיקייה המכילה רקעים",
+          "label": "תיקיית רקעים"
+        },
+        "directory-dark": {
+          "description": "תיקיית רקעים המשמשת במצב תצוגה כהה",
+          "label": "תיקיית מצב כהה",
+          "placeholder": "~/Pictures/Wallpapers"
+        },
+        "directory-light": {
+          "description": "תיקיית רקעים המשמשת במצב תצוגה בהיר",
+          "label": "תיקיית מצב בהיר",
+          "placeholder": "~/Pictures/Wallpapers"
+        },
+        "edge-smoothness": {
+          "description": "ריכוך קצוות המעבר בין רקעים",
+          "label": "חלקות קצוות"
+        },
+        "enabled": {
+          "description": "הפעל את שירות הרקעים"
+        },
+        "fill-color": {
+          "description": "צבע אחיד המוצג מאחורי התמונה באזורים לא מכוסים",
+          "label": "צבע מילוי"
+        },
+        "fill-mode": {
+          "description": "כיצד הרקעים מותאמים למסך",
+          "label": "מצב מילוי"
+        },
+        "monitor-directory": {
+          "label": "תיקיית רקעים"
+        },
+        "monitor-directory-dark": {
+          "label": "תיקיית מצב כהה",
+          "placeholder": "~/Pictures/Wallpapers"
+        },
+        "monitor-directory-light": {
+          "label": "תיקיית מצב בהיר",
+          "placeholder": "~/Pictures/Wallpapers"
+        },
+        "panel": {
+          "button": "פתח חלונית",
+          "description": "פתח את חלונית בורר הרקעים",
+          "label": "חלונית רקעים"
+        },
+        "per-monitor-directories": {
+          "description": "השתמש בתיקיות רקעים נפרדות עבור כל צג",
+          "label": "תיקיות לפי צג"
+        },
+        "transition-duration": {
+          "description": "משך זמן אנימציית החלפת הרקע באלפיות שנייה",
+          "label": "משך מעבר"
+        },
+        "transition-on-startup": {
+          "description": "הפעל מעבר כאשר המעטפת מציגה רקע בפעם הראשונה",
+          "label": "הנפש בעת הפעלה"
+        },
+        "transitions": {
+          "description": "אפקטים זמינים בעת שינוי רקע (אחד נבחר באקראי בכל שינוי)",
+          "label": "אפקטי מעבר"
+        }
+      }
+    },
+    "session-actions": {
+      "add": "הוסף פעולה",
+      "clear-glyph": "נקה",
+      "command-label": "פקודת מעטפת",
+      "command-placeholder": "פקודת bash אופציונלית, השאר ריק להתנהגות מובנית",
+      "command-required-placeholder": "פקודת מעטפת להפעלה",
+      "countdown-seconds-description": "המתן מספר שניות זה לפני הפעלה; הפעל שוב כדי לאשר מיד; 0 מפעיל מיד",
+      "countdown-seconds-label": "ספירה לאחור (בשניות)",
+      "glyph-label": "סמל (Glyph)",
+      "glyph-picker-title": "סמל פעולה",
+      "kind-section-label": "התנהגות",
+      "label-field": "תווית",
+      "label-placeholder": "טקסט כפתור אופציונלי",
+      "shortcut-label": "קיצור דרך",
+      "variant": {
+        "default": "ברירת מחדל",
+        "destructive": "הרסני",
+        "ghost": "Ghost",
+        "outline": "Outline",
+        "primary": "ראשי",
+        "secondary": "משני"
+      },
+      "variant-label": "סגנון כפתור"
+    },
+    "widgets": {
+      "instances": {
+        "cpu": "CPU",
+        "date": "תאריך",
+        "input-volume": "עוצמת קלט",
+        "network-rx": "רשת RX",
+        "network-tx": "רשת TX",
+        "output-volume": "עוצמת פלט",
+        "ram": "RAM",
+        "temp": "טמפרטורה"
+      },
+      "options": {
+        "always": "תמיד",
+        "cpu-temp": "טמפרטורת CPU",
+        "cpu-usage": "שימוש ב-CPU",
+        "disk-percent": "אחוז דיסק",
+        "full": "מלא",
+        "gauge": "Gauge",
+        "glyph": "סמל",
+        "gpu-temp": "טמפרטורת GPU",
+        "gpu-usage": "שימוש ב-GPU",
+        "gpu-vram": "GPU VRAM",
+        "graph": "גרף",
+        "graphic": "גרפי",
+        "icon-and-text": "סמל וטקסט",
+        "icon-only": "סמל בלבד",
+        "id": "מזהה",
+        "input": "קלט",
+        "instance": "לפי מיקום",
+        "name": "שם",
+        "net-rx": "רשת RX",
+        "net-tx": "רשת TX",
+        "none": "ללא",
+        "on-hover": "במעבר עכבר",
+        "output": "פלט",
+        "ram-percent": "אחוז RAM",
+        "ram-used": "RAM בשימוש",
+        "screenshot-primary-fullscreen": "מסך מלא",
+        "screenshot-primary-region": "אזור",
+        "shared": "משותף",
+        "short": "קצר",
+        "swap-percent": "אחוז Swap",
+        "text": "טקסט",
+        "text-only": "טקסט בלבד",
+        "workspace-label-centered": "ממורכז",
+        "workspace-label-corner": "פינה",
+        "workspace-label-inside": "בתוך הגלולה"
+      },
+      "settings": {
+        "active-color": {
+          "description": "צבע המשמש למחווני פרטיות פעילים; נתמכים גם צבעי HEX קבועים",
+          "label": "צבע פעיל"
+        },
+        "active-opacity": {
+          "description": "אטימות הסמל של החלון הפעיל (ממוקד)",
+          "label": "אטימות סמל פעיל"
+        },
+        "active-pill-size": {
+          "description": "אורך גלולת סביבת עבודה פעילה לאורך הסרגל, כמכפלה מעובי הגלולה",
+          "label": "גודל גלולה פעילה",
+          "workspaces-description": "אורך גלולת סביבת עבודה פעילה לאורך הסרגל, כמכפלה מעובי הגלולה; תוויות עשויות להתרחב מעבר לזה"
+        },
+        "album-art-only": {
+          "description": "הצג רק את עטיפת האלבום המעגלית ללא שם הרצועה",
+          "label": "עטיפת אלבום בלבד"
+        },
+        "anchor": {
+          "description": "נעץ ווידג'ט זה כעוגן יישור המרכז",
+          "label": "עוגן"
+        },
+        "art-size": {
+          "description": "גודל עטיפת המדיה בפיקסלים",
+          "label": "גודל עטיפה"
+        },
+        "bands": {
+          "description": "מספר רצועות הויזואליזציה",
+          "label": "רצועות"
+        },
+        "cam-filter-regex": {
+          "description": "ביטוי רגולרי (Regex) לשמות תהליכי מצלמה שיש להתעלם מהם",
+          "label": "מסנן מצלמה Regex"
+        },
+        "capsule": {
+          "description": "צייר Capsule מאחורי ווידג'ט זה",
+          "label": "Capsule"
+        },
+        "capsule-border": {
+          "description": "תפקיד צבע לקו המתאר של ה-Capsule; נתמכים גם צבעי HEX קבועים",
+          "label": "גבול Capsule"
+        },
+        "capsule-fill": {
+          "description": "תפקיד צבע לרקע ה-Capsule; נתמכים גם צבעי HEX קבועים",
+          "label": "רקע Capsule"
+        },
+        "capsule-foreground": {
+          "description": "תפקיד צבע לתוכן בתוך ה-Capsule; נתמכים גם צבעי HEX קבועים",
+          "label": "חזית Capsule"
+        },
+        "capsule-opacity": {
+          "description": "אטימות רקע ה-Capsule",
+          "label": "אטימות Capsule"
+        },
+        "capsule-padding": {
+          "description": "ריווח פנימי בתוך ה-Capsule",
+          "label": "ריווח פנימי Capsule"
+        },
+        "capsule-radius": {
+          "description": "רדיוס פינות עבור Capsule של ווידג'ט זה; השאר ריק לצורת גלולה אוטומטית, או הגדר ל-0 לפינות ישרות",
+          "label": "רדיוס Capsule",
+          "taskbar-description": "רדיוס פינות עבור ווידג'ט Capsule, מחווני דיסק של סביבות עבודה, וקבוצות של סביבות עבודה; השאר ריק לצורת גלולה אוטומטית, או הגדר ל-0 לפינות ישרות",
+          "workspaces-description": "רדיוס פינות עבור ווידג'ט Capsule זה וגלולות סביבות העבודה; השאר ריק לצורת גלולה אוטומטית, או הגדר ל-0 לפינות ישרות"
+        },
+        "centered": {
+          "description": "מרכז את פסי הויזואליזציה במקום ליישר אותם לקצה",
+          "label": "ממורכז"
+        },
+        "color": {
+          "description": "תפקיד צבע לסמל ולתווית של ווידג'ט זה; נתמכים גם צבעי HEX קבועים",
+          "label": "צבע"
+        },
+        "color-1": {
+          "description": "צבע מעבר ראשון בויזואליזציה",
+          "label": "צבע ראשון"
+        },
+        "color-2": {
+          "description": "צבע מעבר שני בויזואליזציה",
+          "label": "צבע שני"
+        },
+        "command": {
+          "description": "פקודת מעטפת המופעלת בלחיצה שמאלית על כפתור זה",
+          "label": "פקודת לחיצה שמאלית"
+        },
+        "custom-image": {
+          "description": "נתיב לתמונה מותאמת אישית; השאר ריק כדי להשתמש בסמל (glyph)",
+          "dialog-title": "בחר תמונה מותאמת אישית",
+          "label": "תמונה מותאמת אישית"
+        },
+        "custom-image-colorize": {
+          "description": "צבע את התמונה המותאמת אישית בעזרת הגדרת צבע הסמל של הווידג'ט",
+          "label": "צבע תמונה מותאמת אישית"
+        },
+        "custom-labels": {
+          "description": "מפה שמות של פריסות מקלדת לתוויות מותאמות אישית",
+          "label": "תוויות מותאמות אישית"
+        },
+        "cycle-command": {
+          "description": "פקודה המופעלת בעת מעבר בין פריסות מקלדת",
+          "label": "פקודת החלפה"
+        },
+        "detached-panel": {
+          "description": "פתח את המגירה כחלונית צפה עם רקע משלה במקום למזג אותה עם הסרגל",
+          "label": "חלונית מנותקת"
+        },
+        "device": {
+          "description": "מכשיר לניטור או לבקרה",
+          "label": "מכשיר"
+        },
+        "display": {
+          "active-window-description": "סמל, כותרת, או שניהם על סרגלים אופקיים; סרגלים אנכיים נשארים עם סמל בלבד",
+          "description": "מצב תצוגה לווידג'ט זה",
+          "label": "תצוגה"
+        },
+        "display-mode": {
+          "description": "עבד את הסוללה כצורה גרפית או כסמל Tabler",
+          "label": "מצב תצוגה"
+        },
+        "drawer": {
+          "description": "הצג כפתור Tray בסרגל ופתח פריטים בתוך חלונית",
+          "label": "השתמש בחלונית מגירה"
+        },
+        "drawer-columns": {
+          "description": "מספר סמלי Tray לשורה בחלונית המגירה",
+          "label": "עמודות במגירה"
+        },
+        "empty-color": {
+          "description": "תפקיד צבע המשמש לסביבות עבודה ריקות; נתמכים גם צבעי HEX קבועים",
+          "label": "צבע ריק"
+        },
+        "focused-color": {
+          "description": "תפקיד צבע המשמש לסביבת העבודה הממוקדת; נתמכים גם צבעי HEX קבועים",
+          "label": "צבע ממוקד"
+        },
+        "font-family": {
+          "description": "גופן לווידג'ט זה; השאר ריק כדי לרשת את הגופן מהסרגל",
+          "label": "משפחת גופנים"
+        },
+        "font-weight": {
+          "description": "ברירת מחדל יורשת את משקל הגופן מהסרגל",
+          "label": "משקל גופן"
+        },
+        "format": {
+          "description": "מחרוזת תבנית השעה",
+          "label": "פורמט"
+        },
+        "glyph": {
+          "description": "שם הסמל (glyph)",
+          "label": "סמל",
+          "sysmon-description": "סמל מותאם אישית; השאר ריק כדי להשתמש בסמל של המדד שנבחר"
+        },
+        "group-by-workspace": {
+          "description": "קבץ סמלי שורת משימות לתוך קפסולות סביבת עבודה כאשר נתוני קומפוזיטור זמינים",
+          "label": "קבץ לפי סביבת עבודה"
+        },
+        "group-single-icon-per-app": {
+          "description": "בעת קיבוץ לפי סביבת עבודה, כווץ חלונות מרובים מאותה אפליקציה לסמל אחד עם תג ספירה",
+          "label": "סמל אחד לאפליקציה"
+        },
+        "height": {
+          "description": "גובה הווידג'ט בפיקסלים",
+          "label": "גובה"
+        },
+        "hidden": {
+          "description": "מזהי פריטי Tray שיש להסתיר",
+          "label": "פריטים מוסתרים"
+        },
+        "hide-empty-workspaces": {
+          "description": "בעת קיבוץ לפי סביבת עבודה, השמט קפסולות שאין להן חלונות פעילים ברשימת שורת המשימות",
+          "label": "הסתר סביבות עבודה ריקות"
+        },
+        "hide-inactive": {
+          "description": "הסתר סמלי פרטיות לא פעילים והסתר את הווידג'ט כאשר שום דבר אינו פעיל",
+          "label": "הסתר לא פעילים"
+        },
+        "hide-when-empty": {
+          "description": "הסתר גלולות של סביבות עבודה כשאין חלונות פתוחים",
+          "label": "הסתר כשריק",
+          "workspaces-description": "הסתר גלולות של סביבות עבודה שאין בהן חלונות פתוחים"
+        },
+        "hide-when-full": {
+          "description": "הסתר את ווידג'ט הסוללה בטעינה מלאה",
+          "label": "הסתר בטעינה מלאה"
+        },
+        "hide-when-no-connected-device": {
+          "description": "הסתר את ווידג'ט ה-Bluetooth כשאין מכשיר מחובר",
+          "label": "הסתר כשאין מכשיר מחובר"
+        },
+        "hide-when-no-media": {
+          "description": "הסתר את ווידג'ט המדיה כשאין נגן MPRIS פעיל",
+          "label": "הסתר כשאין מדיה"
+        },
+        "hide-when-no-unread": {
+          "description": "הסתר את ווידג'ט ההתראות כשאין התראות חדשות שלא נקראו",
+          "label": "הסתר כשאין התראות חדשות"
+        },
+        "hide-when-off": {
+          "description": "הסתר את מחוון מקשי הנעילה כשהוא אינו פעיל",
+          "label": "הסתר כשהוא כבוי"
+        },
+        "hide-when-plugged": {
+          "description": "הסתר את ווידג'ט הסוללה כשהיא מחוברת לחשמל",
+          "label": "הסתר כשמחובר לחשמל"
+        },
+        "hide-when-single-layout": {
+          "description": "הסתר את ווידג'ט פריסת המקלדת אלא אם מוגדרת יותר מפריסה אחת",
+          "label": "הסתר כשיש פריסה יחידה"
+        },
+        "highlight-color": {
+          "description": "צבע שמתקבל בסף הקריטי או מעליו",
+          "label": "צבע הדגשה"
+        },
+        "hot-reload": {
+          "description": "טען מחדש את הווידג'ט המתוסרט כשהמקור שלו משתנה",
+          "label": "Hot reload"
+        },
+        "icon-color": {
+          "description": "עוקף את צבע הווידג'ט עבור סמלים בלבד; נתמכים גם צבעי HEX קבועים",
+          "label": "צבע סמל"
+        },
+        "icon-size": {
+          "description": "גודל סמל בפיקסלים",
+          "label": "גודל סמל"
+        },
+        "icon-spacing": {
+          "description": "ריווח בין סמלי מחווני פרטיות בפיקסלים",
+          "label": "ריווח סמלים"
+        },
+        "inactive-color": {
+          "description": "צבע המשמש למחווני פרטיות לא פעילים; נתמכים גם צבעי HEX קבועים",
+          "label": "צבע לא פעיל"
+        },
+        "inactive-opacity": {
+          "description": "אטימות סמלים לחלונות לא פעילים (שאינם ממוקדים)",
+          "label": "אטימות סמל לא פעיל"
+        },
+        "inactive-pill-size": {
+          "description": "אורך מינימלי לגלולת סביבת עבודה לא פעילה לאורך הסרגל, כמכפלה מעובי הגלולה",
+          "label": "גודל גלולה לא פעילה",
+          "workspaces-description": "אורך מינימלי לגלולת סביבת עבודה לא פעילה לאורך הסרגל, כמכפלה מעובי הגלולה; תוויות עשויות להתרחב מעבר לזה"
+        },
+        "interface": {
+          "description": "ממשק רשת לניטור; השאר ריק כדי להשתמש בסך הכל על פני כל הממשקים",
+          "label": "ממשק"
+        },
+        "label": {
+          "description": "טקסט סטטי אופציונלי המוצג על כפתור זה",
+          "label": "תווית"
+        },
+        "label-min-width": {
+          "description": "רוחב תווית מינימלי בפיקסלים כדי למנוע שינויי גודל",
+          "label": "רוחב תווית מינימלי"
+        },
+        "labels-only-when-occupied": {
+          "description": "הסתר תוויות סביבת עבודה בסביבות עבודה ריקות ולא פעילות",
+          "label": "תוויות רק כשהסביבה מאוכלסת",
+          "workspaces-description": "הצג תוויות מזהה או שם של סביבת עבודה בסביבות עם חלונות פתוחים ובסביבת העבודה הפעילה גם אם היא ריקה; תגים ריקים אחרים נשארים ללא תווית"
+        },
+        "length": {
+          "description": "אורך המרווח בפיקסלים",
+          "label": "אורך"
+        },
+        "match-adjacent-spacing": {
+          "description": "הרחב פערים בין סמלי Tray בתוך השורה כדי שיתאימו לריווח החזותי של ווידג'טי סרגל סמוכים (כולל ריווח פנימי של Capsule)",
+          "label": "התאם לריווח ווידג'ט סמוך"
+        },
+        "max-label-chars": {
+          "description": "מספר תווים מקסימלי להצגה בשמות של סביבות עבודה",
+          "label": "מספר תווים מקסימלי בתווית",
+          "workspaces-description": "מספר תווים מקסימלי לתוויות של שמות סביבות עבודה"
+        },
+        "max-length": {
+          "description": "אורך ווידג'ט מקסימלי בפיקסלים",
+          "label": "אורך מקסימלי"
+        },
+        "mic-filter-regex": {
+          "description": "ביטוי רגולרי (Regex) לשמות אפליקציות מיקרופון שיש להתעלם מהן",
+          "label": "מסנן מיקרופון Regex"
+        },
+        "middle-command": {
+          "description": "פקודת מעטפת המופעלת בלחיצה אמצעית על כפתור זה; כאשר מוגדרת, לחיצה אמצעית תפעיל פקודה זו במקום את הגדרות הווידג'ט",
+          "label": "פקודת לחיצה אמצעית"
+        },
+        "min-length": {
+          "description": "אורך ווידג'ט מינימלי בפיקסלים",
+          "label": "אורך מינימלי"
+        },
+        "minimal": {
+          "description": "הצג תוויות מזהה או שם של סביבת עבודה בלבד, ללא גלולות מונפשות",
+          "label": "סגנון מינימלי",
+          "workspaces-description": "תוויות סביבת עבודה בטקסט בלבד ללא רקעי גלולה או הנפשת החלקה"
+        },
+        "mirrored": {
+          "description": "שקף את הויזואליזציה סביב המרכז שלה",
+          "label": "משוקף"
+        },
+        "mute-color": {
+          "description": "תפקיד צבע המשמש לסמל ולתווית במצב השתקה; נתמכים גם צבעי HEX קבועים",
+          "label": "צבע השתקה"
+        },
+        "occupied-color": {
+          "description": "תפקיד צבע המשמש לסביבות עבודה מאוכלסות; נתמכים גם צבעי HEX קבועים",
+          "label": "צבע מאוכלס"
+        },
+        "only-active-workspace": {
+          "description": "הסתר חלונות הנמצאים בסביבות עבודה לא פעילות",
+          "label": "רק סביבת עבודה פעילה"
+        },
+        "path": {
+          "description": "נתיב המשמש לסטטיסטיקות דיסק",
+          "label": "נתיב"
+        },
+        "pill-scale": {
+          "description": "כוונן את קנה המידה של גלולות סביבות עבודה",
+          "label": "קנה מידה לגלולות",
+          "workspaces-description": "כוונן את קנה המידה של גלולות סביבות עבודה"
+        },
+        "pinned": {
+          "description": "מזהי פריטי Tray שנשארים גלויים בסרגל כאשר מצב מגירה מופעל",
+          "label": "פריטים נעוצים"
+        },
+        "primary-click": {
+          "description": "פעולה המבוצעת בלחיצה שמאלית על כפתור הסרגל",
+          "label": "לחיצה ראשית"
+        },
+        "right-command": {
+          "description": "פקודת מעטפת המופעלת בלחיצה ימנית על כפתור זה",
+          "label": "פקודת לחיצה ימנית"
+        },
+        "scale": {
+          "description": "שנה קנה מידה של ווידג'ט זה יחסית לקנה המידה של תוכן הסרגל",
+          "label": "קנה מידה"
+        },
+        "scope": {
+          "description": "הפעל סביבת ריצה אחת לכל מיקום של ווידג'ט חי, או שתף סביבת ריצה אחת בין סרגלים בעלי אותו מזהה ווידג'ט",
+          "label": "היקף סביבת ריצה"
+        },
+        "script": {
+          "description": "נתיב לסקריפט ה-lua",
+          "label": "סקריפט"
+        },
+        "scroll-down-command": {
+          "description": "פקודת מעטפת המופעלת בגלילה למטה מעל כפתור זה",
+          "label": "פקודת גלילה למטה"
+        },
+        "scroll-step": {
+          "description": "אחוז שינוי המוחל בכל שלב בגלגלת העכבר",
+          "label": "צעד גלילה"
+        },
+        "scroll-up-command": {
+          "description": "פקודת מעטפת המופעלת בגלילה למעלה מעל כפתור זה",
+          "label": "פקודת גלילה למעלה"
+        },
+        "show-active-indicator": {
+          "description": "הצג נקודה קטנה מתחת לסמל החלון הפעיל בשורת המשימות",
+          "label": "מחוון חלון פעיל"
+        },
+        "show-all-outputs": {
+          "description": "כלול חלונות מכל תצוגה בווידג'ט זה",
+          "label": "הצג את כל הצגים"
+        },
+        "show-caps-lock": {
+          "description": "הצג את מצב ה-Caps Lock",
+          "label": "הצג Caps Lock"
+        },
+        "show-condition": {
+          "description": "הצג טקסט של מצב מזג האוויר",
+          "label": "הצג מצב"
+        },
+        "show-empty-label": {
+          "description": "הצג טקסט של מציין מיקום כאשר אין חלון ממוקד במקום להסתיר את הווידג'ט",
+          "label": "הצג תווית כשהמצב ריק"
+        },
+        "show-icon": {
+          "description": "הצג את סמל הווידג'ט הזה",
+          "label": "הצג סמל"
+        },
+        "show-label": {
+          "description": "הצג טקסט ליד הסמל",
+          "label": "הצג תווית"
+        },
+        "show-num-lock": {
+          "description": "הצג את מצב ה-Num Lock",
+          "label": "הצג Num Lock"
+        },
+        "show-scroll-lock": {
+          "description": "הצג את מצב ה-Scroll Lock",
+          "label": "הצג Scroll Lock"
+        },
+        "show-when-idle": {
+          "description": "השאר את הויזואליזציה גלויה גם כששום מדיה לא מתנגנת",
+          "label": "הצג בעת המתנה"
+        },
+        "show-window-title": {
+          "description": "הצג את כותרת החלון לצד הסמל שלו (רק בסרגלים אופקיים)",
+          "label": "הצג כותרת חלון"
+        },
+        "show-workspace-label": {
+          "description": "הצג תג קטן של סביבת העבודה בקפסולות של שורת משימות מקובצת; כבה לקבוצות סמלים בלבד",
+          "label": "תווית לקפסולת סביבת עבודה"
+        },
+        "stat": {
+          "description": "סטטיסטיקת מערכת להצגה",
+          "label": "מדד"
+        },
+        "taskbar-max-width": {
+          "description": "תקציב רוחב כולל בפיקסלים; כותרות חלונות מתכווצות כדי להתאים ומוסתרות כשהן צרות מדי",
+          "label": "רוחב מקסימלי לשורת המשימות"
+        },
+        "title-scroll": {
+          "description": "מתי כותרת הווידג'ט אמורה לגלול",
+          "label": "גלילת כותרת"
+        },
+        "tooltip": {
+          "description": "תיאור כלים (Tooltip) המוצג במעבר עכבר על כפתור זה",
+          "label": "תיאור כלים (Tooltip)"
+        },
+        "tooltip-format": {
+          "description": "תבנית אופציונלית עבור תיאור הכלים",
+          "label": "פורמט תיאור הכלים"
+        },
+        "type": {
+          "description": "סוג הווידג'ט המובנה עבור ווידג'ט זה בעל השם",
+          "label": "סוג"
+        },
+        "vertical-format": {
+          "description": "תבנית אופציונלית לשימוש בסרגלים אנכיים",
+          "label": "פורמט אנכי"
+        },
+        "warning-color": {
+          "description": "צבע שמוחל כאשר הטעינה נמצאת בסף האזהרה של המערכת או מתחתיו",
+          "label": "צבע אזהרה"
+        },
+        "width": {
+          "description": "רוחב הווידג'ט בפיקסלים",
+          "label": "רוחב"
+        },
+        "window-title-max-width": {
+          "description": "רוחב מקסימלי בפיקסלים לכותרות חלונות",
+          "label": "רוחב כותרת מקסימלי לחלון"
+        },
+        "workspace-group-capsule": {
+          "description": "צייר את הרקע ואת קו המתאר סביב כל סביבת עבודה מקובצת; כבה כדי לשמור על קיבוץ סמלים ותוויות דיסק בלבד",
+          "label": "Capsule לקבוצת סביבת עבודה"
+        },
+        "workspace-label-placement": {
+          "description": "בפינה, ממורכז על הקצה, או בתוך הגלולה",
+          "label": "מיקום תווית סביבת העבודה"
+        }
+      },
+      "types": {
+        "active-window": "חלון פעיל",
+        "audio-visualizer": "ויזואליזציית שמע",
+        "battery": "סוללה",
+        "bluetooth": "Bluetooth",
+        "brightness": "בהירות",
+        "caffeine": "Caffeine",
+        "clipboard": "לוח",
+        "clock": "שעון",
+        "control-center": "מרכז הבקרה",
+        "custom-button": "כפתור מותאם אישית",
+        "keyboard-layout": "פריסת מקלדת",
+        "launcher": "משגר",
+        "lock-keys": "מקשי נעילה",
+        "media": "מדיה",
+        "network": "רשת",
+        "nightlight": "תאורת לילה",
+        "notifications": "התראות",
+        "power-profile": "פרופיל צריכת חשמל",
+        "privacy": "מחוון פרטיות",
+        "screenshot": "צילום מסך",
+        "scripted": "מתוסרט",
+        "session": "סשן",
+        "settings": "הגדרות",
+        "spacer": "מרווח (Spacer)",
+        "sysmon": "מנטר מערכת",
+        "taskbar": "שורת משימות",
+        "test": "בדיקה",
+        "theme-mode": "מצב תצוגה",
+        "tray": "Tray",
+        "volume": "עוצמת שמע",
+        "wallpaper": "רקע",
+        "weather": "מזג אוויר",
+        "workspaces": "סביבות עבודה"
+      }
+    },
+    "window": {
+      "export-config": "ייצא תצורה…",
+      "export-config-saved": "ייצוא התצורה נשמר.",
+      "filter-modified": "שונה",
+      "native-title": "הגדרות Noctalia",
+      "no-results": "לא נמצאו הגדרות",
+      "no-results-hint": "נסה שם הגדרה או מפתח תצורה אחר.",
+      "reset-page": "אפס דף",
+      "reset-page-confirm": "אשר איפוס",
+      "search-placeholder": "חפש הגדרות…",
+      "support-report": "דוח תמיכה",
+      "support-report-saved": "דוח התמיכה נשמר.",
+      "support-report-title": "שמור דוח תמיכה",
+      "title": "הגדרות"
+    }
+  },
+  "setup-wizard": {
+    "browse": "עיון",
+    "builtin-palette": "פלטה מובנית",
+    "footer-note": "תוכל לשנות זאת בהמשך בהגדרות.",
+    "get-started": "התחל",
+    "mode": "מצב",
+    "no-wallpaper-selected": "לא נבחר רקע",
+    "select-wallpaper": "בחר רקע",
+    "subtitle": "כמה בחירות מהירות כדי להתחיל.",
+    "title": "ברוך הבא אל Noctalia",
+    "wallpaper": "רקע",
+    "wallpaper-scheme": "סכמת הרקע"
+  },
+  "system": {
+    "hardware": {
+      "unknown": "לא ידוע",
+      "unknown-cpu": "CPU לא ידוע",
+      "unknown-distro": "הפצה לא ידועה",
+      "unknown-gpu": "GPU לא ידוע"
+    }
+  },
+  "theme": {
+    "scheme": {
+      "dysfunctional": "לא פונקציונלי",
+      "faithful": "נאמן למקור",
+      "m3-content": "תוכן M3",
+      "m3-fruit-salad": "סלט פירות M3",
+      "m3-monochrome": "מונוכרומטי M3",
+      "m3-rainbow": "קשת M3",
+      "m3-tonal-spot": "Tonal Spot M3",
+      "muted": "מעומעם",
+      "soft": "רך",
+      "vibrant": "תוסס"
+    }
+  },
+  "time": {
+    "duration": {
+      "less-than-day": "פחות מיום אחד",
+      "less-than-minute": "<1דק'",
+      "three-parts": "{first} {second} {third}",
+      "two-parts": "{first} {second}"
+    },
+    "file": {
+      "unknown": "לא ידוע"
+    },
+    "relative": {
+      "days-ago": "לפני יום {count}",
+      "days-ago-plural": "לפני {count} ימים",
+      "hours-ago": "לפני שעה {count}",
+      "hours-ago-plural": "לפני {count} שעות",
+      "just-now": "ממש עכשיו",
+      "minutes-ago": "לפני דקה {count}",
+      "minutes-ago-plural": "לפני {count} דקות"
+    },
+    "units": {
+      "day": "יום {count}",
+      "day-plural": "{count} ימים",
+      "hour": "שעה {count}",
+      "hour-plural": "{count} שעות",
+      "minute": "דקה {count}",
+      "minute-plural": "{count} דקות",
+      "month": "חודש {count}",
+      "month-plural": "{count} חודשים",
+      "year": "שנה {count}",
+      "year-plural": "{count} שנים"
+    }
+  },
+  "tray": {
+    "menu": {
+      "empty": "אין פריטי תפריט...",
+      "pin": "נעץ",
+      "unpin": "בטל נעיצה"
+    }
+  },
+  "ui": {
+    "controls": {
+      "search-picker": {
+        "empty": "אין תוצאות",
+        "placeholder": "חיפוש..."
+      },
+      "select": {
+        "placeholder": "בחר אפשרות"
+      }
+    },
+    "dialogs": {
+      "color-picker": {
+        "title": "צבע"
+      },
+      "file": {
+        "actions": {
+          "open": "פתח",
+          "save": "שמור",
+          "select-folder": "בחר תיקייה"
+        },
+        "empty-filtered": "אין קבצים שתואמים למסנן הנוכחי",
+        "entry": {
+          "folder": "תיקייה"
+        },
+        "filename-placeholder": "שם קובץ",
+        "filter-placeholder": "סנן...",
+        "sort": {
+          "ascending": "↑",
+          "date": "תאריך",
+          "descending": "↓",
+          "name": "שם",
+          "size": "גודל"
+        },
+        "title": {
+          "default": "דו-שיח של קבצים",
+          "open": "פתח קובץ",
+          "save": "שמור קובץ",
+          "select-folder": "בחר תיקייה"
+        }
+      },
+      "glyph-picker": {
+        "all-categories": "הכל",
+        "search-placeholder": "חפש סמלים (glyphs)…",
+        "title": "בחר סמל"
+      }
+    }
+  },
+  "wallpaper": {
+    "panel": {
+      "all-monitors": "הכל",
+      "color-title": "צבע רקע",
+      "filter-placeholder": "סנן...",
+      "flatten": "שטח",
+      "loading": "טוען רקעים...",
+      "sort-date-asc": "מיין לפי תאריך (ישנים קודם)",
+      "sort-date-desc": "מיין לפי תאריך (חדשים קודם)",
+      "sort-name-asc": "מיין לפי שם (א-ת)",
+      "sort-name-desc": "מיין לפי שם (ת-א)",
+      "title": "רקע"
+    }
+  },
+  "weather": {
+    "conditions": {
+      "full": {
+        "clear-sky": "שמיים בהירים",
+        "drizzle": "טפטוף",
+        "fog": "ערפל",
+        "mainly-clear": "בהיר בעיקר",
+        "overcast": "מעונן חלקית עד מעונן",
+        "partly-cloudy": "מעונן חלקית",
+        "rain-showers": "ממטרי גשם",
+        "snow": "שלג",
+        "snow-showers": "ממטרי שלג",
+        "thunderstorm": "סופת רעמים",
+        "unknown": "לא ידוע"
+      },
+      "short": {
+        "clear": "בהיר",
+        "cloudy": "מעונן",
+        "drizzle": "טפטוף",
+        "fog": "ערפל",
+        "mostly-clear": "לרוב בהיר",
+        "overcast": "מעונן",
+        "showers": "ממטרים",
+        "snow": "שלג",
+        "snow-showers": "ממטרי שלג",
+        "storm": "סופה",
+        "weather": "מזג אוויר"
+      }
+    },
+    "errors": {
+      "fetch-failed": "הבאת נתוני מזג אוויר נכשלה",
+      "parse-weather": "לא ניתן היה לפענח תגובת מזג אוויר"
+    }
+  },
+  "window-switcher": {
+    "empty": "אין חלונות פתוחים",
+    "hint": "Tab · Shift+Tab · מקשי חצים · שחרר Alt כדי לעבור · Esc לביטול",
+    "title": "חלונות"
+  }
+}
